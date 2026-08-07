@@ -160,7 +160,7 @@ export const experience = [
   {
     role: "Project Head",
     company: "IvLabs — VNIT Nagpur",
-    period: "2023 — Present",
+    period: "2025 — Present",
     description:
       "Project Head of IvLabs, VNIT's robotics research group. Conducted Python and OpenCV workshops for incoming freshers, introducing them to computer vision fundamentals. Showcased the Bipedal Robot at the C.V. Raman Expo, demonstrating inverse kinematics and COM-based stabilization to a broad technical audience.",
     tech: ["Python", "OpenCV", "Robotics", "Workshops", "Bipedal Robot"],
