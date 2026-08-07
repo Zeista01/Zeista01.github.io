@@ -134,9 +134,25 @@ export const sideProjects = [
 
 export const experience = [
   {
-    role: "Robotics Research Intern",
+    role: "Research Intern",
+    company: "University of Trento — Safe MPC & Learned Control-Invariant Sets",
+    period: "June 2026 — Ongoing",
+    description:
+      "Benchmarking a safe model predictive controller for a tilted hexarotor (aSTedH) in acados, using a neural viability kernel (learned control-invariant safe set, via l4casadi) as the terminal constraint; advised by Prof. Andrea Del Prete and Dr. Elias Fontanari. Compared three terminal-constraint variants — naive, zero-velocity hard-terminal, and learned safe-set with safe-abort — across narrow-corridor, pillar, maze, clutter and tunnel maps, showing that the viability-set controller uniquely stays feasible through narrow passages or safely aborts without collision. Analyzed the free-space representation limits of a single axis-aligned box and prototyped online box adaptation to improve navigation through non-convex passages.",
+    tech: ["acados", "l4casadi", "Safe MPC", "Viability Kernel", "Neural Networks", "Aerial Robotics"],
+  },
+  {
+    role: "Research Intern",
+    company: "Indian Institute of Science (IISc), Bangalore — Safe Learning, CBF/CLF, Neural ODEs",
+    period: "May 2026 — July 2026",
+    description:
+      "Built a certificate-based safe controller from expert demonstrations: a progress-conditioned neural dynamical-system flow, a quadratic CLF, and a learned composite CBF, fused online through a CLF-CBF quadratic program safety filter. Designed a PointNet-style permutation-invariant obstacle encoder with a smooth-minimum composite barrier and pose/scale augmentation, achieving zero-shot generalization to unseen obstacle poses, with an exact geometric backstop for provable non-penetration. Validated on a Franka Research 3 needle-steering task in simulation across 106 rollouts with 0 penetrations, benchmarked against fixed-pose and analytic-SDF baselines.",
+    tech: ["Neural ODEs", "CBF", "CLF", "Quadratic Programming", "PointNet", "PyTorch", "Franka Research 3"],
+  },
+  {
+    role: "Research Intern",
     company: "IIT BHU — QBot LQR Project",
-    period: "May 2025 — June 2025",
+    period: "May 2025 — July 2025",
     description:
       "Implemented an LQR controller for real-time trajectory tracking on a differential drive QBot. Developed and tuned the full control strategy in MATLAB/Simulink, minimizing state deviation and control effort across diverse trajectories. Verified controller performance through rigorous hardware experiments on the Quanser QBot platform and used inverse kinematics for accurate state estimation from wheel encoder data.",
     tech: ["MATLAB", "Simulink", "LQR", "Quanser QBot", "Inverse Kinematics", "Embedded Control"],
