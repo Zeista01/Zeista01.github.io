@@ -1,0 +1,385 @@
+/* ==========================================================================
+   Editorial Technical Dossier Modal & High-Res Poster Lightbox
+   ========================================================================== */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(5, 6, 9, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(0.85rem, 2.5vw, 2.25rem);
+  overflow-y: auto;
+}
+
+.modal-backdrop.is-open {
+  display: flex;
+}
+
+.dossier {
+  width: 100%;
+  max-width: 1120px;
+  margin-block: auto;
+  background: var(--bg-alt);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-elev);
+  overflow: hidden;
+  animation: dossier-in var(--base) var(--ease);
+}
+
+@keyframes dossier-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.dossier__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.5rem clamp(1.25rem, 3vw, 2.35rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.dossier__kicker {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+
+.dossier__title {
+  font-size: clamp(1.32rem, 2.4vw, 1.92rem);
+  line-height: 1.15;
+}
+
+.dossier__subtitle {
+  margin-top: 0.35rem;
+  font-size: 0.91rem;
+  color: var(--ink-2);
+}
+
+.dossier__close {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--ink);
+  transition: all var(--fast) var(--ease);
+}
+
+.dossier__close:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.dossier__gallery {
+  background: #06080c;
+  border-bottom: 1px solid var(--line);
+}
+
+.dossier__stage {
+  min-height: 310px;
+  max-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.35rem;
+}
+
+.dossier__stage img,
+.dossier__stage video {
+  width: auto;
+  max-width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+  border-radius: var(--r-sm);
+}
+
+.dossier__stage--plate {
+  background: #0c0f16;
+}
+
+.dossier__stage--plate img {
+  background: #ffffff;
+  padding: 0.65rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.dossier__media-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding: 0.8rem clamp(1.25rem, 3vw, 2.35rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.dossier__caption {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  color: #c5cedb;
+}
+
+.dossier__thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+  padding: 0.8rem clamp(1.25rem, 3vw, 2.35rem) 1.1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.dossier-tab {
+  padding: 0.36rem 0.76rem;
+  border-radius: var(--r-pill);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: #aeb8c7;
+  transition: all var(--fast) var(--ease);
+}
+
+.dossier-tab:hover {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.42);
+}
+
+.dossier-tab.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.dossier__body {
+  padding: clamp(1.4rem, 3vw, 2.35rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.dossier__kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.dossier__kpi {
+  padding: 0.95rem 0.9rem 0.95rem 0;
+}
+
+.dossier__kpi-val {
+  font-family: var(--font-display);
+  font-size: 1.24rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.dossier__kpi-lbl {
+  display: block;
+  margin-top: 0.16rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-3);
+}
+
+/* Give Right Technical Column Generous Width So Formulas & Tables Never Wrap Awkwardly (Fixes P0 #5!) */
+.dossier__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+  gap: 1.75rem 2.25rem;
+}
+
+.dossier__h {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+}
+
+.dossier__text {
+  font-size: 0.94rem;
+  color: var(--ink-2);
+  line-height: 1.68;
+}
+
+.dossier__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.58rem;
+  font-size: 0.91rem;
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+
+.dossier__list li {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.dossier__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.64rem;
+  width: 5px;
+  height: 1.5px;
+  background: var(--accent);
+}
+
+.dossier__list strong {
+  color: var(--ink);
+}
+
+.formula-box {
+  padding: 0.9rem 1rem;
+  border-radius: var(--r-sm);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.7;
+  color: var(--ink);
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+  white-space: pre;
+  margin: 0;
+}
+
+.bench-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+}
+
+.bench-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.bench-table th,
+.bench-table td {
+  padding: 0.58rem 0.68rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.bench-table th:not(:first-child),
+.bench-table td:not(:first-child) {
+  text-align: right;
+}
+
+.bench-table th {
+  background: var(--surface);
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-3);
+}
+
+.bench-table tr:last-child td {
+  border-bottom: none;
+}
+
+.bench-table tr.is-highlight td {
+  background: var(--safe-soft);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.dossier__footer {
+  padding: 1.15rem clamp(1.25rem, 3vw, 2.35rem);
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.dossier__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+/* Full-Screen High-Resolution Poster Lightbox (Scannable QR & Zoom) */
+.poster-lightbox {
+  width: 100%;
+  max-width: 1360px;
+  margin-block: auto;
+  background: #0d1017;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-elev);
+}
+
+.poster-lightbox__bar {
+  padding: 0.9rem 1.35rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: #f4f3ef;
+}
+
+.poster-lightbox__scroll {
+  max-height: 82vh;
+  overflow: auto;
+  padding: 1rem;
+  background: #141822;
+}
+
+.poster-lightbox__img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  background: #ffffff;
+  transition: width 240ms var(--ease);
+  cursor: zoom-in;
+}
+
+.poster-lightbox__img.is-zoomed {
+  width: 165%;
+  max-width: none;
+  cursor: zoom-out;
+}
+
+@media (max-width: 880px) {
+  .dossier__grid {
+    grid-template-columns: 1fr;
+  }
+}

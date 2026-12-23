@@ -1,15 +1,2011 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Robotics & Controls Engineer | Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aniket Kumar Singh — Robotics &amp; Safety-Critical Control</title>
+  <meta name="description" content="Aniket Kumar Singh — Robotics &amp; Control researcher at VNIT Nagpur. Incoming Company Intern in Advanced Robotics at Addverb Bot Valley (Jan 2027). Safe MPC, Control Barrier Functions (CBF/CLF), convex optimization, and legged locomotion." />
+  <meta name="author" content="Aniket Kumar Singh" />
+  <link rel="canonical" href="https://zeista01.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aniket Kumar Singh — Robotics &amp; Safety-Critical Control" />
+  <meta property="og:description" content="Safety-critical control, CBF/CLF safety filters, real-time safe MPC, and legged locomotion. Research across University of Trento, IISc Bangalore, IIT (BHU), and incoming Company Intern at Addverb Bot Valley." />
+  <meta property="og:url" content="https://zeista01.github.io/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/modal.css" />
+
+  <script>
+    (function () {
+      var t = localStorage.getItem('aks-theme-v3');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aniket Kumar Singh",
+    "url": "https://zeista01.github.io/",
+    "email": "mailto:aniket21singh07@gmail.com",
+    "jobTitle": "Robotics & Control Researcher",
+    "affiliation": [
+      { "@type": "Organization", "name": "Visvesvaraya National Institute of Technology, Nagpur" },
+      { "@type": "Organization", "name": "Addverb Technologies" },
+      { "@type": "Organization", "name": "University of Trento" }
+    ],
+    "sameAs": [
+      "https://github.com/Zeista01",
+      "https://www.linkedin.com/in/aniket-kumar-84829b2a7/"
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ======================================================================
+       Floating Architectural Navigation
+       ====================================================================== -->
+  <header class="nav-wrap">
+    <div class="nav-bar">
+      <a class="nav-brand" href="#top" aria-label="Aniket Kumar Singh — Home">
+        <span class="nav-brand__monogram" aria-hidden="true">AK</span>
+        <span>Aniket Kumar Singh</span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Primary navigation">
+        <a class="nav-pill__link" href="#research">Research</a>
+        <a class="nav-pill__link" href="#ongoing">Ongoing</a>
+        <a class="nav-pill__link" href="#experience">Experience</a>
+        <a class="nav-pill__link" href="#work">Work</a>
+        <a class="nav-pill__link" href="#capabilities">Capabilities</a>
+        <a class="nav-pill__link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle" class="nav-icon-btn" aria-label="Switch color theme" title="Toggle light or dark theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+        </button>
+
+        <a class="nav-cv" href="cv/Aniket_Kumar_Singh_CV.pdf" target="_blank" rel="noopener noreferrer">
+          CV ↗
+        </a>
+
+        <button type="button" id="menu-toggle" class="nav-icon-btn nav-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M4 8h16M4 16h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-drawer__list">
+      <a class="mobile-drawer__link" href="#research">Research <span>01</span></a>
+      <a class="mobile-drawer__link" href="#ongoing">Ongoing Research <span>02</span></a>
+      <a class="mobile-drawer__link" href="#experience">Experience <span>03</span></a>
+      <a class="mobile-drawer__link" href="#work">Selected Work <span>04</span></a>
+      <a class="mobile-drawer__link" href="#capabilities">Capabilities <span>05</span></a>
+      <a class="mobile-drawer__link" href="#contact">Contact <span>06</span></a>
+    </div>
+    <a class="btn btn--solid" href="cv/Aniket_Kumar_Singh_CV.pdf" target="_blank" rel="noopener noreferrer" style="width: 100%;">
+      Download CV (PDF) ↗
+    </a>
+  </nav>
+
+  <main id="main">
+    <!-- ====================================================================
+         Hero — Above-the-Fold Split + 4-Plate Live Motion Showcase
+         ==================================================================== -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-top-rail">
+          <span class="hero-top-rail__status">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Incoming Company Intern · <strong>Addverb Bot Valley (Jan 11, 2027)</strong>
+          </span>
+          <span>VNIT Nagpur · B.Tech Mechanical (2023–2027)</span>
+          <span>IEEE IROS 2026 Workshop (AIM-Ctrl)</span>
+        </div>
+
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-title">Aniket<br />Kumar Singh</h1>
+
+            <p class="hero-thesis">
+              <span>Safety-critical control,</span> real-time optimization &amp; autonomous robotics.
+            </p>
+
+            <p class="hero-bio">
+              Final-year Mechanical Engineering student at VNIT Nagpur working on <strong>CBF/CLF safety filters</strong>, <strong>real-time safe MPC</strong>, learned control-invariant sets, and convex legged locomotion—with research at the <strong>University of Trento</strong>, <strong>IISc Bangalore</strong>, and <strong>IIT (BHU)</strong>, and joining <strong>Addverb Technologies</strong> as Company Intern in Advanced Robotics.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn--solid" href="#work">Selected Work ↓</a>
+              <a class="btn btn--line" href="#research">IROS ’26 Poster</a>
+              <a class="btn btn--ghost" href="cv/Aniket_Kumar_Singh_CV.pdf" target="_blank" rel="noopener noreferrer">Curriculum Vitae ↗</a>
+            </div>
+
+            <div class="hero-links">
+              <a href="https://github.com/Zeista01" target="_blank" rel="noopener noreferrer">GitHub / Zeista01 ↗</a>
+              <a href="https://www.linkedin.com/in/aniket-kumar-84829b2a7/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="mailto:aniket21singh07@gmail.com">aniket21singh07@gmail.com</a>
+            </div>
+          </div>
+
+          <!-- 4-Plate Live Motion Hero Showcase (GIFs/Animations Primary + Static Render in Small PiP Box!) -->
+          <div class="hero-stage" aria-label="Live robotics simulations and hardware showcase">
+            <div class="hero-stage__viewport">
+              <!-- Plate 01: Live Lossless GeoShield-LfD Moving Obstacles GIF + Clean Top Bar + Official Poster PiP -->
+              <div class="hero-plate hero-plate--science is-active" data-plate="0">
+                <div class="hero-plate__topbar">
+                  <span>01 / GEOSHIELD-LFD · IEEE IROS 2026</span>
+                  <strong>0 / 106 CONTACTS · 98% UNSEEN SHAPES</strong>
+                </div>
+                <div class="hero-plate__science-body">
+                  <img src="media/gif/cbf_dynamic_transrotate.gif" alt="GeoShield-LfD closed-loop steering around moving and rotating obstacles" />
+                  <div class="hero-pip hero-pip--light-border" aria-label="Official IROS 2026 workshop poster preview">
+                    <img src="media/img/geoshield_poster.png" alt="GeoShield-LfD IROS 2026 poster preview" />
+                    <div class="hero-pip__tag">
+                      <span>IROS ’26 Poster</span>
+                      <span>IISc</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Plate 02: Live HD Unitree Go2 Staircase Ascent + 4K Studio Render PiP -->
+              <div class="hero-plate" data-plate="1">
+                <video class="hero-plate__bg" data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/go2_stairs_ascend_hd_poster.jpg" aria-label="Unitree Go2 climbing a 5-step staircase under convex QP MPC in MuJoCo">
+                  <source src="media/video/go2_stairs_ascend_hd.mp4" type="video/mp4" />
+                </video>
+                <div class="hero-plate__scrim"></div>
+                <span class="hero-plate__badge">02 / Convex QP MPC · Unitree Go2</span>
+                <div class="hero-plate__caption">
+                  <div class="hero-plate__title">Centroidal MPC Quadruped</div>
+                  <div class="hero-plate__metric">0.6 m/s trot · 5-step stairs · 10.0 ms loop</div>
+                </div>
+                <div class="hero-pip" aria-label="Unitree Go2 high-resolution MuJoCo model">
+                  <img src="media/img/go2_cover.jpg" alt="Unitree Go2 MuJoCo studio render" />
+                  <div class="hero-pip__tag">
+                    <span>Unitree Go2</span>
+                    <span>MuJoCo</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Plate 03: Live Hardware Quanser QBot Circular Run + 2K Hardware Studio Photo PiP -->
+              <div class="hero-plate" data-plate="2">
+                <video class="hero-plate__bg" data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/qbot_cir_poster.jpg" aria-label="Physical Quanser QBot tracking a circular trajectory via time-varying LQR">
+                  <source src="media/video/qbot_cir.mp4" type="video/mp4" />
+                </video>
+                <div class="hero-plate__scrim"></div>
+                <span class="hero-plate__badge">03 / Hardware LQR · IIT (BHU)</span>
+                <div class="hero-plate__caption">
+                  <div class="hero-plate__title">Quanser QBot Hardware LQR</div>
+                  <div class="hero-plate__metric">QUARC real-time · ode45 Riccati</div>
+                </div>
+                <div class="hero-pip" aria-label="Quanser QBot hardware platform photo">
+                  <img src="media/img/qbot_bot.jpg" alt="Physical Quanser QBot platform" />
+                  <div class="hero-pip__tag">
+                    <span>QBot Platform</span>
+                    <span>2.2 kg</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Plate 04: Live 30fps Vivid CARLA Pure Pursuit + Car Follower HUD PiP -->
+              <div class="hero-plate" data-plate="3">
+                <video class="hero-plate__bg" data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/adas_ppc_poster.jpg" aria-label="CARLA Pure Pursuit path tracking simulation">
+                  <source src="media/video/adas_ppc.mp4" type="video/mp4" />
+                </video>
+                <div class="hero-plate__scrim"></div>
+                <span class="hero-plate__badge">04 / CARLA ADAS · PyTorch U-Net</span>
+                <div class="hero-plate__caption">
+                  <div class="hero-plate__title">Pure Pursuit &amp; Lane U-Net</div>
+                  <div class="hero-plate__metric">78.99 FPS on NVIDIA Tesla T4</div>
+                </div>
+                <div class="hero-pip" aria-label="CARLA car follower telemetry simulation">
+                  <video data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/adas_carfollower_poster.jpg">
+                    <source src="media/video/adas_carfollower.mp4" type="video/mp4" />
+                  </video>
+                  <div class="hero-pip__tag">
+                    <span>Car Follower</span>
+                    <span>CARLA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-stage__rail" role="tablist" aria-label="Select showcase platform">
+              <button type="button" class="stage-btn is-active" role="tab" aria-selected="true">
+                <span class="stage-btn__idx">01</span>
+                <span class="stage-btn__name">GeoShield-LfD</span>
+              </button>
+              <button type="button" class="stage-btn" role="tab" aria-selected="false">
+                <span class="stage-btn__idx">02</span>
+                <span class="stage-btn__name">Unitree Go2 MPC</span>
+              </button>
+              <button type="button" class="stage-btn" role="tab" aria-selected="false">
+                <span class="stage-btn__idx">03</span>
+                <span class="stage-btn__name">QBot Hardware</span>
+              </button>
+              <button type="button" class="stage-btn" role="tab" aria-selected="false">
+                <span class="stage-btn__idx">04</span>
+                <span class="stage-btn__name">CARLA ADAS</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Architectural Institutional Tape (Crisply Anchored Above/At Fold!) -->
+        <div class="inst-tape" aria-label="Verified institutional affiliations">
+          <a class="inst-cell inst-cell--incoming" href="#exp-addverb">
+            <span class="inst-cell__tag">Incoming · Jan 11, 2027</span>
+            <span class="inst-cell__org">Addverb Bot Valley</span>
+            <span class="inst-cell__meta">Company Intern · Adv. Robotics</span>
+          </a>
+          <a class="inst-cell" href="#exp-trento">
+            <span class="inst-cell__tag">June 2026 — Present</span>
+            <span class="inst-cell__org">University of Trento</span>
+            <span class="inst-cell__meta">Safe MPC · acados &amp; l4casadi</span>
+          </a>
+          <a class="inst-cell" href="#exp-iisc">
+            <span class="inst-cell__tag">May — July 2026</span>
+            <span class="inst-cell__org">IISc Bangalore</span>
+            <span class="inst-cell__meta">Learned CBFs · IROS ’26</span>
+          </a>
+          <a class="inst-cell" href="#exp-iitbhu">
+            <span class="inst-cell__tag">May — July 2025</span>
+            <span class="inst-cell__org">IIT (BHU) Varanasi</span>
+            <span class="inst-cell__meta">QBot LQR Hardware</span>
+          </a>
+          <a class="inst-cell" href="#exp-ivlabs">
+            <span class="inst-cell__tag">2025 — Present</span>
+            <span class="inst-cell__org">IvLabs · VNIT Nagpur</span>
+            <span class="inst-cell__meta">Project Head, Robotics Lab</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Chapter 01: Featured Publication Monograph + Official IROS '26 Poster
+         ==================================================================== -->
+    <section id="research" class="chapter chapter--alt">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div>
+            <div class="chapter-eyebrow">01 / Publication</div>
+            <h2 class="chapter-title">Featured <em>Research</em></h2>
+          </div>
+          <p class="chapter-lead">
+            Accepted at IEEE IROS 2026 Workshop on AI Meets Control (AIM-Ctrl, Pittsburgh). Certifies moving and unseen-shape obstacles online without re-synthesis, backed by a discrete-time safety proof.
+          </p>
+        </div>
+
+        <article class="reveal">
+          <div class="pub-monograph__top">
+            <div>
+              <div class="pub-badges">
+                <span class="chip chip--safe"><span class="pulse-dot" aria-hidden="true"></span>Accepted · IEEE IROS 2026 Workshop (AIM-Ctrl)</span>
+                <span class="chip">HiRo Lab · IISc Bengaluru</span>
+                <span class="chip">Pittsburgh · 1 Oct 2026</span>
+              </div>
+
+              <h3 class="pub-monograph__title">
+                GeoShield-LfD: Pose-Generalizing Control Barrier Functions for Moving Obstacles
+              </h3>
+
+              <p class="pub-monograph__authors">
+                <strong>Aniket Kumar Singh</strong>, Varuni Buereddy, Ravi Prakash
+              </p>
+
+              <p class="pub-monograph__abstract">
+                Proposed a Learning-from-Demonstration framework pairing a pose-generalizing neural Control Barrier Function with an exact geometric safety backstop. A permutation-invariant PointNet obstacle encoder and smooth-minimum composite barrier (<span class="inline-math">β = 1000</span>, <span class="inline-math">Δ = 10 mm</span>) certify obstacles of arbitrary shape, scale, and pose online via an OSQP CLF-CBF-QP safety filter—backed by a discrete-time non-penetration proof (<strong>Proposition 1</strong>) independent of the learned certificate.
+              </p>
+            </div>
+
+            <div class="pub-monograph__side">
+              <div class="pub-kpis">
+                <div class="pub-kpi">
+                  <span class="pub-kpi__val pub-kpi__val--safe">0 / 106</span>
+                  <span class="pub-kpi__lbl">Contacts across Franka Research 3 rollouts</span>
+                </div>
+                <div class="pub-kpi">
+                  <span class="pub-kpi__val">98%</span>
+                  <span class="pub-kpi__lbl">Unsafe detection on unseen shapes (vs. 55% <span style="white-space: nowrap;">CN-CBF</span>)</span>
+                </div>
+                <div class="pub-kpi">
+                  <span class="pub-kpi__val">100% Safe</span>
+                  <span class="pub-kpi__lbl">36 held-out scenes (≥&nbsp;11&nbsp;mm clearance)</span>
+                </div>
+              </div>
+
+              <div class="pub-actions">
+                <a class="btn btn--solid btn--sm" href="papers/GeoShield-LfD_AIM-Ctrl_poster.pdf" target="_blank" rel="noopener noreferrer">Poster PDF ↗</a>
+                <button type="button" class="btn btn--line btn--sm" data-open-poster>Zoom Poster</button>
+                <a class="btn btn--line btn--sm" href="https://github.com/Zeista01/learned_cbf_for_expert_trajectory" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a class="btn btn--line btn--sm" href="https://openreview.net/group?id=IEEE.org/IROS/2026/Workshop/AIM-Ctrl/Authors&referrer=%5BHomepage%5D(%2F)" target="_blank" rel="noopener noreferrer">OpenReview ↗</a>
+                <button type="button" class="btn btn--line btn--sm" data-open-dossier="geoshield-lfd">Full Dossier</button>
+                <button type="button" id="copy-bibtex-btn" class="btn btn--ghost btn--sm mono">Copy BibTeX</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Mode Interactive Exhibit: Official IROS Poster First | Live Rollouts | Safety Fields | Vector Architecture -->
+          <div class="exhibit">
+            <div class="exhibit__bar">
+              <div class="seg-tabs" role="tablist" aria-label="GeoShield-LfD visual exhibit mode">
+                <button type="button" class="seg-tab is-active" data-exhibit-tab="poster" role="tab" aria-selected="true">01 · Official IROS ’26 Poster</button>
+                <button type="button" class="seg-tab" data-exhibit-tab="rollouts" role="tab" aria-selected="false">02 · Live Rollouts (3× GIF)</button>
+                <button type="button" class="seg-tab" data-exhibit-tab="fields" role="tab" aria-selected="false">03 · Learned CBF &amp; Field</button>
+                <button type="button" class="seg-tab" data-exhibit-tab="arch" role="tab" aria-selected="false">04 · Architecture &amp; Results</button>
+              </div>
+              <span class="exhibit__note">2807×1984 poster (working QR) · Lossless rollouts · 4K official paper figures</span>
+            </div>
+
+            <!-- Panel 1 (DEFAULT ACTIVE): Official IROS 2026 Poster (Unobstructed Scannable QR Code + Full-Screen Zoom) -->
+            <div class="exhibit-panel is-active" data-exhibit-panel="poster">
+              <div class="poster-showcase">
+                <div class="poster-showcase__bar">
+                  <span>OFFICIAL IEEE IROS 2026 AIM-CTRL POSTER · 2807×1984 HD · QR CODE VERIFIED SCANNABLE</span>
+                  <div style="display: flex; gap: 0.5rem; align-items: center;">
+                    <button type="button" class="arch-btn is-active" data-open-poster>Inspect Full-Screen Zoom</button>
+                    <a class="arch-btn" href="papers/GeoShield-LfD_AIM-Ctrl_poster.pdf" target="_blank" rel="noopener noreferrer">Open Vector PDF ↗</a>
+                  </div>
+                </div>
+                <div class="poster-showcase__frame" data-open-poster title="Click to zoom high-resolution IROS 2026 poster">
+                  <img src="media/img/geoshield_poster.png" alt="GeoShield-LfD official IEEE IROS 2026 AIM-Ctrl workshop poster with scannable code and data QR code" loading="eager" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: 3-Up Lossless Native GIFs (Flush Container Grid + Equal Caption Heights) -->
+            <div class="exhibit-panel" data-exhibit-panel="rollouts">
+              <div class="exhibit-grid-3">
+                <figure class="science-plate">
+                  <div class="science-plate__frame">
+                    <img src="media/gif/cbf_gen_6obs.gif" alt="Closed-loop rollout generalizing zero-shot across 6 randomized obstacles" loading="lazy" />
+                  </div>
+                  <figcaption class="science-plate__meta">
+                    <strong>6-Obstacle Generalization</strong>
+                    <span>0 contacts · ≥&nbsp;11&nbsp;mm</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="science-plate">
+                  <div class="science-plate__frame">
+                    <img src="media/gif/cbf_expanding_rotating.gif" alt="Closed-loop steering around expanding and rotating obstacles" loading="lazy" />
+                  </div>
+                  <figcaption class="science-plate__meta">
+                    <strong>Expanding &amp; Rotating</strong>
+                    <span>Deforming obstacles</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="science-plate">
+                  <div class="science-plate__frame">
+                    <img src="media/gif/cbf_dynamic_transrotate.gif" alt="Closed-loop steering around translating and rotating obstacles" loading="lazy" />
+                  </div>
+                  <figcaption class="science-plate__meta">
+                    <strong>Moving &amp; Rotating</strong>
+                    <span>Online CLF-CBF-QP</span>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <!-- Panel 3: Side-by-Side High-Res Learned CBF & Streamline Vector Field -->
+            <div class="exhibit-panel" data-exhibit-panel="fields">
+              <div class="exhibit-grid-2">
+                <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/img/cbf_learned_cbf.png" data-zoom-title="GeoShield-LfD — Learned Composite Control Barrier Function Bφ(x) (Paper Fig.)">
+                  <div class="science-plate__frame">
+                    <img src="media/img/cbf_learned_cbf.png" alt="Final learned composite Control Barrier Function B_phi(x) contour plot" loading="lazy" />
+                  </div>
+                  <figcaption class="science-plate__meta">
+                    <strong>Learned Composite CBF B<sub>φ</sub>(x)</strong>
+                    <span>Dashed B = 0 · Δ = 10&nbsp;mm ⤢</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/img/cbf_vector_field.png" data-zoom-title="GeoShield-LfD — Closed-Loop Filtered Safety Vector Field (Paper Fig.)">
+                  <div class="science-plate__frame">
+                    <img src="media/img/cbf_vector_field.png" alt="Closed-loop safety streamline vector field diverting around critical obstacles" loading="lazy" />
+                  </div>
+                  <figcaption class="science-plate__meta">
+                    <strong>Closed-Loop Safety Field</strong>
+                    <span>ẋ = f<sub>θ</sub>(x) + u<sub>safe</sub>(x) ⤢</span>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <!-- Panel 4: Official 4K Paper Fig. 1 Architecture + Interactive Paper Results Suite -->
+            <div class="exhibit-panel" data-exhibit-panel="arch">
+              <div class="exhibit-arch-stack">
+                <div class="paper-showcase">
+                  <div class="paper-showcase__bar">
+                    <span>PAPER FIG. 1 · GEOSHIELD-LFD ARCHITECTURE — POINTNET COMPOSITE CBF + CLF-CBF-QP + PROP. 1 BACKSTOP</span>
+                    <strong>4K Official Paper Figure · Click to zoom ⤢</strong>
+                  </div>
+                  <div class="paper-showcase__frame" data-zoom-plate data-zoom-src="media/img/geoshield_paper_fig1_arch.png" data-zoom-title="GeoShield-LfD Paper Fig. 1 — Implemented Architecture (3818×1739 4K)" tabindex="0" role="button" aria-label="Zoom GeoShield-LfD Paper Figure 1 Architecture">
+                    <img src="media/img/geoshield_paper_fig1_arch.png" alt="Official GeoShield-LfD Paper Figure 1 architecture showing offline PointNet composite barrier, nominal Neural ODE flow, corridor CLF, and online CLF-CBF QP with discrete projection and exact geometric backstop" loading="lazy" />
+                  </div>
+                </div>
+
+                <div>
+                  <div class="arch-switcher" role="tablist" aria-label="GeoShield-LfD paper results figures">
+                    <button type="button" class="arch-btn is-active" data-gs-result-key="bars3" role="tab" aria-selected="true">01 · Benchmarks &amp; Ablation (a–c)</button>
+                    <button type="button" class="arch-btn" data-gs-result-key="gen" role="tab" aria-selected="false">02 · Zero-Shot 5-Obstacle Scene</button>
+                    <button type="button" class="arch-btn" data-gs-result-key="dyn" role="tab" aria-selected="false">03 · Moving &amp; Rotating Timeline</button>
+                    <button type="button" class="arch-btn" data-gs-result-key="stats" role="tab" aria-selected="false">04 · 30-Rollout Clearance Stats</button>
+                  </div>
+                  <figure class="science-plate science-plate--zoomable" id="gs-result-plate" data-zoom-plate data-zoom-src="media/img/geoshield_paper_bars3.png" data-zoom-title="GeoShield-LfD Paper Results — (a) 36-Scene Baselines, (b) Unseen Shapes, (c) Augmentation Ablation (4K)">
+                    <div class="science-plate__frame">
+                      <img id="gs-result-img" src="media/img/geoshield_paper_bars3.png" alt="Three-panel paper benchmark: (a) 100% safety across 36 held-out generalization scenes vs five baselines, (b) 98% unseen-shape unsafe detection vs 55% CN-CBF, and (c) augmentation ablation lowering false-safe rate to 2.7%" loading="lazy" />
+                    </div>
+                    <figcaption class="science-plate__meta">
+                      <strong id="gs-result-title">Paper Results (a–c) — Baselines, Unseen Shapes &amp; Augmentation Ablation</strong>
+                      <span id="gs-result-cap">100% safe (36 scenes) · 98% novel-shape recall · 2.7% false-safe ⤢</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Chapter 02: Ongoing Research (Space Co-Design & VBOC Safe MPC)
+         ==================================================================== -->
+    <section id="ongoing" class="chapter">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div>
+            <div class="chapter-eyebrow">02 / Ongoing Research</div>
+            <h2 class="chapter-title">Active <em>Investigations</em></h2>
+          </div>
+          <p class="chapter-lead">
+            Two active research frontiers in autonomous robotics: agentic hardware–software co-design for reconfigurable planetary explorers, and viability-kernel receding-constraint safe MPC for aerial vehicles.
+          </p>
+        </div>
+
+        <div class="ongoing-list">
+          <!-- Ongoing 01: Hardware-Software Co-Design for Reconfigurable Extraterrestrial Explorer -->
+          <article id="ongoing-codesign" class="ongoing-monograph reveal">
+            <div class="ongoing-monograph__head">
+              <div>
+                <div class="ongoing-monograph__index">01 · Space Robotics &amp; Agentic Co-Design</div>
+                <div class="pub-badges">
+                  <span class="chip chip--safe"><span class="pulse-dot" aria-hidden="true"></span>Ongoing Research</span>
+                  <span class="chip">Design–Simulate–Deploy</span>
+                  <span class="chip">Harbor · FreeCAD · MuJoCo</span>
+                </div>
+
+                <h3 class="ongoing-monograph__title">
+                  Hardware–Software Co-Design for Reconfigurable Extraterrestrial Explorer
+                </h3>
+
+                <p class="ongoing-monograph__abstract">
+                  Exploring whether a single LLM agent can jointly design the mechanical docking interface (capture cone + pin in <strong>FreeCAD</strong>) and author a standalone <span class="inline-math">S<sub>0</sub></span> control policy (RGB-D + proprioception, zero live LLM calls) for a reconfigurable planetary explorer under strict <strong>SWaP</strong> bounds. Built from a fixed inventory of two robotic snakes (<strong>30 Dynamixel drives</strong>, 34 links), one hardware design must serve <strong>two snakes</strong>, a <strong>quadruped</strong> spanning a <span class="inline-math">0.50&nbsp;m</span> Martian crevasse, and an upright <strong>humanoid</strong> climbing a 4-step staircase—closed through automated <strong>L1–L4 Harbor verifiers</strong> and a 3D-printed physical testbed.
+                </p>
+
+                <div class="tags">
+                  <span class="tag tag--core">MuJoCo</span>
+                  <span class="tag tag--core">FreeCAD</span>
+                  <span class="tag tag--core">Harbor Eval</span>
+                  <span class="tag">Blender EEVEE</span>
+                  <span class="tag">Dynamixel</span>
+                  <span class="tag">Reconfigurable Robotics</span>
+                </div>
+              </div>
+
+              <div class="pub-monograph__side">
+                <div class="pub-kpis">
+                  <div class="pub-kpi">
+                    <span class="pub-kpi__val pub-kpi__val--safe">3 Forms</span>
+                    <span class="pub-kpi__lbl">Two Snakes → Quadruped → Humanoid</span>
+                  </div>
+                  <div class="pub-kpi">
+                    <span class="pub-kpi__val">30 Drives</span>
+                    <span class="pub-kpi__lbl">Fixed inventory · L1–L4 gates (SF &gt; 2)</span>
+                  </div>
+                  <div class="pub-kpi">
+                    <span class="pub-kpi__val">0.50&nbsp;m · 4 Steps</span>
+                    <span class="pub-kpi__lbl">Martian crevasse &amp; 4-step stairs</span>
+                  </div>
+                </div>
+
+                <div class="pub-actions">
+                  <button type="button" class="btn btn--solid btn--sm" data-open-dossier="codesign-explorer">Inspect Full Dossier →</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3-Tab Scoped Visual Exhibit: Paper Figures | Mission & L1-L4 Protocol | Printed Prototype -->
+            <div class="exhibit" data-scoped-exhibit>
+              <div class="exhibit__bar">
+                <div class="seg-tabs" role="tablist" aria-label="Space Co-Design visual exhibit">
+                  <button type="button" class="seg-tab is-active" data-scoped-tab="paper" role="tab" aria-selected="true">01 · Paper Figures (Fig. 1 &amp; Fig. 3)</button>
+                  <button type="button" class="seg-tab" data-scoped-tab="protocol" role="tab" aria-selected="false">02 · Mission &amp; L1–L4 Verifiers</button>
+                  <button type="button" class="seg-tab" data-scoped-tab="hardware" role="tab" aria-selected="false">03 · 3D-Printed Pilot &amp; Testbed</button>
+                </div>
+                <span class="exhibit__note">600–800 DPI paper figures · Click any plate to zoom full-screen ⤢</span>
+              </div>
+
+              <!-- Co-Design Tab 1 (DEFAULT ACTIVE): Official Paper Fig. 1 (Three Loops) + Fig. 3 (3x3 Pilot Matrix) & Terrain Stages -->
+              <div class="exhibit-panel is-active" data-scoped-panel="paper">
+                <div class="ongoing-exhibit-stack">
+                  <div class="paper-showcase">
+                    <div class="paper-showcase__bar">
+                      <span>PAPER FIG. 1 · THE THREE LOOPS — DESIGN (FREECAD) · SIMULATE (MUJOCO) · DEPLOY (PHYSICAL TERRAIN)</span>
+                      <strong>600 DPI Archival Plate · Click to zoom ⤢</strong>
+                    </div>
+                    <div class="paper-showcase__frame" data-zoom-plate data-zoom-src="media/ongoing/codesign_paper_fig1_loops.png" data-zoom-title="Paper Fig. 1 — Design–Simulate–Deploy Three-Loop Architecture (600 DPI)" tabindex="0" role="button" aria-label="Zoom Paper Figure 1: Design-Simulate-Deploy three-loop architecture">
+                      <img src="media/ongoing/codesign_paper_fig1_loops.png" alt="Paper Figure 1 showing the Design-Simulate-Deploy three-loop co-design architecture spanning FreeCAD hardware design, MuJoCo policy iteration, and real-world physical terrain deployment" loading="lazy" />
+                    </div>
+                  </div>
+
+                  <div class="exhibit-grid-codesign">
+                    <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/codesign_paper_fig3_pilot.jpg" data-zoom-title="Paper Fig. 3 — Pilot Progress Across Simulation, Printed Robot &amp; Test Terrain (800 DPI)">
+                      <div class="science-plate__frame">
+                        <img src="media/ongoing/codesign_paper_fig3_pilot.jpg" alt="Paper Figure 3: 3x3 pilot progress matrix showing Two snake robots docked, Quadruped, and Humanoid across Simulation, Printed robot, and On the test terrain" loading="lazy" />
+                      </div>
+                      <figcaption class="science-plate__meta">
+                        <strong>Paper Fig. 3 — Pilot Matrix (Sim · Printed · Terrain)</strong>
+                        <span>Snakes · Quadruped · Humanoid ⤢</span>
+                      </figcaption>
+                    </figure>
+
+                    <div class="ongoing-stage-stack">
+                      <div class="ongoing-stage-card" data-zoom-plate data-zoom-src="media/ongoing/codesign_stage_crevasse.jpg" data-zoom-title="Task 1 — Quadruped Spanning the 0.50 m Martian Crevasse (1080p Render)">
+                        <div class="ongoing-stage-card__media">
+                          <img src="media/ongoing/codesign_stage_crevasse.jpg" alt="Quadruped configuration spanning the 0.50 m Martian crevasse" loading="lazy" />
+                          <span class="frame-tag">Task 1 · 0.50 m Crevasse</span>
+                        </div>
+                        <div class="duo-panel__cap">
+                          <span>Quadruped Crevasse Span</span>
+                          <span>2 Ends / Bank</span>
+                        </div>
+                      </div>
+
+                      <div class="ongoing-stage-card" data-zoom-plate data-zoom-src="media/ongoing/codesign_stage_stairs.jpg" data-zoom-title="Task 2 — Upright Humanoid Ascending the 4-Step Martian Staircase (1080p Render)">
+                        <div class="ongoing-stage-card__media">
+                          <img src="media/ongoing/codesign_stage_stairs.jpg" alt="Humanoid configuration ascending the four-step Martian staircase" loading="lazy" />
+                          <span class="frame-tag">Task 2 · 4-Step Staircase</span>
+                        </div>
+                        <div class="duo-panel__cap">
+                          <span>Humanoid Upright Climb</span>
+                          <span>4 × 62 mm Risers</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Co-Design Tab 2: 8-Checkpoint Mission Formula & L1–L4 Automated Verifier Gates -->
+              <div class="exhibit-panel" data-scoped-panel="protocol">
+                <div class="exhibit-grid-2">
+                  <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/codesign_scheme_mission.png" data-zoom-title="8-Checkpoint Continuous Mission Formula (2.4K Plate)">
+                    <div class="science-plate__frame">
+                      <img src="media/ongoing/codesign_scheme_mission.png" alt="Eight-checkpoint continuous mission grading across dock, crawl, quadruped crossing, stair climb, and separation" loading="lazy" />
+                    </div>
+                    <figcaption class="science-plate__meta">
+                      <strong>8-Checkpoint Mission Formula</strong>
+                      <span>2 s Hold + 1.05 m Usable Travel ⤢</span>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/codesign_scheme_checks.png" data-zoom-title="L1–L4 Automated Verifier Gates (2.4K Plate)">
+                    <div class="science-plate__frame">
+                      <img src="media/ongoing/codesign_scheme_checks.png" alt="Four-level verification scoring matrix L1 SWaP, L2 joint integrity, L3 support polygon and work, L4 structural yield strength" loading="lazy" />
+                    </div>
+                    <figcaption class="science-plate__meta">
+                      <strong>L1–L4 Automated Verifier Gates</strong>
+                      <span>≤ 6.5 kg · 30 Drives · SF &gt; 2 ⤢</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <!-- Co-Design Tab 3: Physical 3D-Printed Prototype & Red Mars Crevasse Testbed -->
+              <div class="exhibit-panel" data-scoped-panel="hardware">
+                <div class="exhibit-grid-3">
+                  <figure class="hw-photo-card" data-zoom-plate data-zoom-src="media/ongoing/codesign_hw_snakes.jpg" data-zoom-title="3D-Printed Dual Snake Modules — Dynamixel Fixed Inventory">
+                    <div class="hw-photo-card__media">
+                      <img src="media/ongoing/codesign_hw_snakes.jpg" alt="3D-printed dual snake robots with Dynamixel MX-64 and MX-28 actuators" loading="lazy" />
+                    </div>
+                    <figcaption class="duo-panel__cap">
+                      <span>Dual Snake Modules</span>
+                      <span>Dynamixel MX / XM</span>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="hw-photo-card" data-zoom-plate data-zoom-src="media/ongoing/codesign_hw_quad.jpg" data-zoom-title="3D-Printed Docked Quadruped Prototype — Studio View">
+                    <div class="hw-photo-card__media">
+                      <img src="media/ongoing/codesign_hw_quad.jpg" alt="3D-printed reconfigurable quadruped prototype showing central docking coupler" loading="lazy" />
+                    </div>
+                    <figcaption class="duo-panel__cap">
+                      <span>Docked Quadruped</span>
+                      <span>Printed Pilot Latch</span>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="hw-photo-card" data-zoom-plate data-zoom-src="media/ongoing/codesign_hw_mars_quad.jpg" data-zoom-title="Physical 3D-Printed Quadruped on Red Martian Crevasse Testbed">
+                    <div class="hw-photo-card__media">
+                      <img src="media/ongoing/codesign_hw_mars_quad.jpg" alt="Physical 3D-printed quadruped robot spanning the red Martian crevasse test terrain" loading="lazy" />
+                    </div>
+                    <figcaption class="duo-panel__cap">
+                      <span>Physical Mars Testbed</span>
+                      <span>Crevasse Rig</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ongoing 02: VBOC & Receding-Constraint Safe MPC for Aerial Vehicles -->
+          <article id="ongoing-vboc" class="ongoing-monograph reveal">
+            <div class="ongoing-monograph__head">
+              <div>
+                <div class="ongoing-monograph__index">02 · Viability Theory &amp; Aerial Safe MPC</div>
+                <div class="pub-badges">
+                  <span class="chip chip--accent"><span class="pulse-dot" aria-hidden="true"></span>Ongoing Research · Univ. of Trento</span>
+                  <span class="chip">acados · CasADi · l4casadi</span>
+                  <span class="chip">aSTedH Tilted Hexarotor</span>
+                </div>
+
+                <h3 class="ongoing-monograph__title">
+                  Viability-Kernel Safe MPC &amp; Receding-Constraint Control for Aerial Vehicles
+                </h3>
+
+                <p class="ongoing-monograph__meta">
+                  Advised by <strong>Prof. Andrea Del Prete</strong> &amp; <strong>Dr. Elias Fontanari</strong> · University of Trento
+                </p>
+
+                <p class="ongoing-monograph__abstract">
+                  Investigating <strong>Viability-Based Optimal Control (VBOC)</strong> and <strong>Receding-Constraint MPC</strong> on the 12-state fully actuated tilted hexarotor (<strong>aSTedH</strong>, <span class="inline-math">R<sub>safe</sub> = 0.557&nbsp;m</span>). Embeds a 2.12M-parameter GELU neural viability-boundary predictor (<span class="inline-math">15D → 3×1024 → 1</span>, <code>sth_gelu.pt</code>) into a C-generated <strong>acados</strong> SQP/HPIPM solver via <strong>l4casadi</strong>. Evaluated terminal VBOC across 6-map June &amp; 90-pair Monte Carlo horizon sweeps, introduced a lookahead-anchored <strong>Adaptive AABB</strong> (+5 goals / 72 pairs), and validated moving-checkpoint <strong>Receding-Constraint MPC</strong> with safe-abort braking (<span class="inline-math">N<sub>brake</sub> = 50</span>) over 200-start slab benchmarks.
+                </p>
+
+                <div class="tags">
+                  <span class="tag tag--core">acados</span>
+                  <span class="tag tag--core">l4casadi / CasADi</span>
+                  <span class="tag tag--core">VBOC Safe MPC</span>
+                  <span class="tag">Receding Constraint</span>
+                  <span class="tag">Adaptive AABB</span>
+                  <span class="tag">C++ / Python</span>
+                </div>
+              </div>
+
+              <div class="pub-monograph__side">
+                <div class="pub-kpis">
+                  <div class="pub-kpi">
+                    <span class="pub-kpi__val pub-kpi__val--safe">161 / 200</span>
+                    <span class="pub-kpi__lbl">Receding slab · 0 breaches (α = 10%)</span>
+                  </div>
+                  <div class="pub-kpi">
+                    <span class="pub-kpi__val">53 → 84</span>
+                    <span class="pub-kpi__lbl">Fixed-box slab goals · fails 38 → 3</span>
+                  </div>
+                  <div class="pub-kpi">
+                    <span class="pub-kpi__val">r = 0.97</span>
+                    <span class="pub-kpi__lbl">Neural twist limit vs. 300 boundary OCPs</span>
+                  </div>
+                </div>
+
+                <div class="pub-actions">
+                  <button type="button" class="btn btn--solid btn--sm" data-open-dossier="vboc-safe-mpc">Inspect Full Dossier &amp; Deck →</button>
+                  <a class="btn btn--line btn--sm" href="#exp-trento">Trento Role ↓</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3-Tab Scoped Visual Exhibit: VBOC Hypothesis Deck | PPT Benchmarks & Tables | Paper-Grade Architecture & OCP Audit -->
+            <div class="exhibit" data-scoped-exhibit>
+              <div class="exhibit__bar">
+                <div class="seg-tabs" role="tablist" aria-label="VBOC Safe MPC visual exhibit">
+                  <button type="button" class="seg-tab is-active" data-scoped-tab="hypothesis" role="tab" aria-selected="true">01 · VBOC Hypothesis &amp; Slides</button>
+                  <button type="button" class="seg-tab" data-scoped-tab="results" role="tab" aria-selected="false">02 · Benchmarks &amp; Tables</button>
+                  <button type="button" class="seg-tab" data-scoped-tab="arch" role="tab" aria-selected="false">03 · System Architecture &amp; OCP Audit</button>
+                </div>
+                <span class="exhibit__note">2.5K curated deck &amp; figures from vboc_hypothesis.pptx · 4K LaTeX/TikZ architecture ⤢</span>
+              </div>
+
+              <!-- VBOC Tab 1 (DEFAULT ACTIVE): Curated 6-Slide Research Deck + PPT Scenario & Monte Carlo Suite -->
+              <div class="exhibit-panel is-active" data-scoped-panel="hypothesis">
+                <div class="ongoing-exhibit-stack">
+                  <div class="vboc-deck" data-vboc-deck>
+                    <div class="vboc-deck__controls">
+                      <div class="vboc-deck__pills" role="tablist" aria-label="VBOC keynote research deck">
+                        <button type="button" class="arch-btn is-active" data-vboc-slide="0" role="tab" aria-selected="true">01 · VBOC Hypothesis</button>
+                        <button type="button" class="arch-btn" data-vboc-slide="1" role="tab" aria-selected="false">02 · 3-Paper Bridge</button>
+                        <button type="button" class="arch-btn" data-vboc-slide="2" role="tab" aria-selected="false">03 · Predictions</button>
+                        <button type="button" class="arch-btn" data-vboc-slide="3" role="tab" aria-selected="false">04 · Neural Predictor</button>
+                        <button type="button" class="arch-btn" data-vboc-slide="4" role="tab" aria-selected="false">05 · Adaptive Box</button>
+                        <button type="button" class="arch-btn" data-vboc-slide="5" role="tab" aria-selected="false">06 · Receding 3-View</button>
+                      </div>
+                      <div class="vboc-deck__nav">
+                        <button type="button" id="vboc-deck-prev" class="vboc-deck__step" aria-label="Previous slide">←</button>
+                        <span id="vboc-deck-counter" class="vboc-deck__counter">01 / 06</span>
+                        <button type="button" id="vboc-deck-next" class="vboc-deck__step" aria-label="Next slide">→</button>
+                      </div>
+                    </div>
+
+                    <div class="vboc-deck__frame">
+                      <div class="vboc-deck__stage" id="vboc-deck-stage" tabindex="0" role="button" aria-label="Zoom current VBOC presentation slide full-screen">
+                        <img id="vboc-deck-img" src="media/ongoing/vboc_slide_hypothesis.png" alt="The VBOC hypothesis defining the viability kernel V and viability boundary partial V with exact LaTeX equations" />
+                      </div>
+                      <div class="vboc-deck__bar">
+                        <div class="vboc-deck__bar-text">
+                          <strong id="vboc-deck-title">Slide 01 — The VBOC Hypothesis (Viability Kernel V &amp; Boundary ∂V)</strong>
+                          <span id="vboc-deck-cap">Formal viability kernel &amp; star-convex boundary speed limit replacing zero-velocity terminal sets</span>
+                        </div>
+                        <button type="button" id="vboc-deck-zoom" class="vboc-deck__zoom">Zoom 2.5K ⤢</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="exhibit-grid-2">
+                    <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/vboc_ppt_june_matrix.png" data-zoom-title="June Study — Outcome by Scenario × Controller Across 6 Environments (PPT Slide 09)">
+                      <div class="science-plate__frame">
+                        <img src="media/ongoing/vboc_ppt_june_matrix.png" alt="Outcome matrix across Baseline, Corridor, Pillars, Maze, Clutter, and Tunnel comparing Naive, Hard-terminal eq, and Receding VBOC" loading="lazy" />
+                      </div>
+                      <figcaption class="science-plate__meta">
+                        <strong>6-Scenario Outcome Matrix (N = 60)</strong>
+                        <span>VBOC clears Corridor · 0 Infeasible ⤢</span>
+                      </figcaption>
+                    </figure>
+
+                    <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/vboc_mc_maps.png" data-zoom-title="Monte Carlo Benchmark Suite — 6 Obstacle Maps × 15 Start–Goal Pairs (PPT Slide 14)">
+                      <div class="science-plate__frame">
+                        <img src="media/ongoing/vboc_mc_maps.png" alt="Six static obstacle environments and 90 randomized Monte Carlo start-goal pairs" loading="lazy" />
+                      </div>
+                      <figcaption class="science-plate__meta">
+                        <strong>6-Environment Monte Carlo Suite</strong>
+                        <span>90 Matched Start–Goal Pairs ⤢</span>
+                      </figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
+
+              <!-- VBOC Tab 2: 100% PPT Benchmarks — Horizon Sweeps, Receding Tables II & III, and Adaptive Box -->
+              <div class="exhibit-panel" data-scoped-panel="results">
+                <div class="ongoing-exhibit-stack">
+                  <div class="exhibit-grid-2">
+                    <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/vboc_ppt_horizon_goals.png" data-zoom-title="Horizon Sweep — Flights Reaching the Goal vs. Prediction Horizon N (PPT Slide 20)">
+                      <div class="science-plate__frame">
+                        <img src="media/ongoing/vboc_ppt_horizon_goals.png" alt="Percentage of flights reaching the goal across prediction horizons N=12 to 60 for VBOC safety margins 0 to 50 percent versus Naive and Zero-velocity plus abort" loading="lazy" />
+                      </div>
+                      <figcaption class="science-plate__meta">
+                        <strong>Goal Completion vs. Horizon N</strong>
+                        <span>VBOC α = 5% peaks at N = 60 (32 / 90) ⤢</span>
+                      </figcaption>
+                    </figure>
+
+                    <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/vboc_ppt_horizon_collisions.png" data-zoom-title="Horizon Sweep — Collision Rate vs. Prediction Horizon N (PPT Slide 21)">
+                      <div class="science-plate__frame">
+                        <img src="media/ongoing/vboc_ppt_horizon_collisions.png" alt="Percentage of flights with a collision across prediction horizons N=12 to 60 comparing VBOC margins against Naive and Zero-velocity plus abort" loading="lazy" />
+                      </div>
+                      <figcaption class="science-plate__meta">
+                        <strong>Collision Rate vs. Horizon N</strong>
+                        <span>90 Matched Flights / Point · α Sweep ⤢</span>
+                      </figcaption>
+                    </figure>
+                  </div>
+
+                  <div class="exhibit-grid-tables">
+                    <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/vboc_slab_table2.png" data-zoom-title="Table II — Slab Approach Over 200 Matched Hexarotor Starts (N = 25, α = 10%, PPT Slide 30)">
+                      <div class="science-plate__frame">
+                        <img src="media/ongoing/vboc_slab_table2.png" alt="Table II showing Receding MPC completing 161 of 200 matched starts with 32 aborts and zero breaches at alpha equals 10 percent" loading="lazy" />
+                      </div>
+                      <figcaption class="science-plate__meta">
+                        <strong>Table II — Slab Benchmark (α = 10%)</strong>
+                        <span>161 / 200 · 0 Breaches ⤢</span>
+                      </figcaption>
+                    </figure>
+
+                    <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/vboc_slab_box_table3.png" data-zoom-title="Table III — Moving vs. Fixed Planning Box Over 100 Matched Starts (PPT Slide 31)">
+                      <div class="science-plate__frame">
+                        <img src="media/ongoing/vboc_slab_box_table3.png" alt="Table III comparing moving versus fixed planning box over 100 matched starts" loading="lazy" />
+                      </div>
+                      <figcaption class="science-plate__meta">
+                        <strong>Table III — Planning Box Sensitivity</strong>
+                        <span>53 → 84 Goals · Fails 38 → 3 ⤢</span>
+                      </figcaption>
+                    </figure>
+                  </div>
+
+                  <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/vboc_ppt_adaptive_outcomes.png" data-zoom-title="Task 3 — Fixed vs. Adaptive Free-Space Box Outcomes Across 6 Maps (72 Pairs / 144 Flights, PPT Slide 18)">
+                    <div class="science-plate__frame">
+                      <img src="media/ongoing/vboc_ppt_adaptive_outcomes.png" alt="Bar chart comparing Fixed versus Adaptive free-space AABB across 6 environments over 72 start-goal pairs showing goals rising from 24 to 29" loading="lazy" />
+                    </div>
+                    <figcaption class="science-plate__meta">
+                      <strong>Adaptive vs. Fixed Free-Space AABB (72 Pairs · 144 Flights)</strong>
+                      <span>Goals 24 → 29 · Narrow Corridor 1 → 4 ⤢</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <!-- VBOC Tab 3: Paper-Grade 4K LaTeX/TikZ Architecture + 300-Case OCP Audit & Table I (α = 2%) -->
+              <div class="exhibit-panel" data-scoped-panel="arch">
+                <div class="ongoing-exhibit-stack">
+                  <div class="paper-showcase">
+                    <div class="paper-showcase__bar">
+                      <span>FIG. V1 · VBOC &amp; RECEDING-CONSTRAINT SAFE MPC SYSTEM ARCHITECTURE (OFFLINE VBOC → L4CASADI → ACADOS SQP)</span>
+                      <strong>4K LaTeX / TikZ Plate · Click to zoom ⤢</strong>
+                    </div>
+                    <div class="paper-showcase__frame" data-zoom-plate data-zoom-src="media/ongoing/vboc_architecture_paper_4k.png" data-zoom-title="Fig. V1 — VBOC &amp; Receding-Constraint Safe MPC System Architecture (4185×2035 4K)" tabindex="0" role="button" aria-label="Zoom VBOC and Receding-Constraint Safe MPC Architecture Diagram">
+                      <img src="media/ongoing/vboc_architecture_paper_4k.png" alt="Publication-grade architecture diagram showing Offline Viability-Boundary Learning (AABB sampling, ray-sweep boundary OCP, 15D to 3x1024 GELU neural predictor, l4casadi export) feeding Online Receding-Constraint Safe MPC (Adaptive AABB, acados SQP/HPIPM with hard receding node r and soft terminal N, feasibility check, receding shift/safe-abort braking, and aSTedH hexarotor closed-loop feedback)" loading="lazy" />
+                    </div>
+                  </div>
+
+                  <div class="exhibit-grid-wide-left">
+                    <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/vboc_twist_fidelity.png" data-zoom-title="Boundary OCP Audit (300 Cases) — Learned Neural Twist Limit vs. Ground Truth (r = 0.97, PPT Slide 25)">
+                      <div class="science-plate__frame">
+                        <img src="media/ongoing/vboc_twist_fidelity.png" alt="Scatter validation of learned VBOC neural twist limit against 300 ground-truth boundary OCP solves showing r=0.97" loading="lazy" />
+                      </div>
+                      <figcaption class="science-plate__meta">
+                        <strong>Boundary OCP Audit (300 Cases)</strong>
+                        <span>r = 0.97 · RMSE = 0.43 ⤢</span>
+                      </figcaption>
+                    </figure>
+
+                    <figure class="science-plate science-plate--zoomable" data-zoom-plate data-zoom-src="media/ongoing/vboc_ppt_slab_table1.png" data-zoom-title="Table I — Slab Approach Over 200 Matched Starts (N = 25, α = 2%, PPT Slide 29)">
+                      <div class="science-plate__frame">
+                        <img src="media/ongoing/vboc_ppt_slab_table1.png" alt="Table I showing Receding MPC completing 158 of 200 matched starts with 31 safe aborts and 11 failures at alpha equals 2 percent" loading="lazy" />
+                      </div>
+                      <figcaption class="science-plate__meta">
+                        <strong>Table I — Slab Benchmark (α = 2%)</strong>
+                        <span>158 / 200 · 31 Safe Aborts ⤢</span>
+                      </figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Chapter 03: Architectural Experience Ledger (Pixel-Aligned Spine!)
+         ==================================================================== -->
+    <section id="experience" class="chapter chapter--alt">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div>
+            <div class="chapter-eyebrow">03 / Experience</div>
+            <h2 class="chapter-title">Research &amp; <em>Industry</em></h2>
+          </div>
+          <p class="chapter-lead">
+            Spanning real-time aerial safe MPC in C++/acados, learned safety certificates at IISc, hardware LQR validation at IIT (BHU), and incoming engineering in Advanced Robotics at Addverb Bot Valley.
+          </p>
+        </div>
+
+        <div class="ledger">
+          <!-- 01. Addverb Technologies — Company Intern (Incoming Jan 11, 2027) -->
+          <article id="exp-addverb" class="ledger-row ledger-row--incoming reveal">
+            <div class="ledger-row__num">01</div>
+            <div class="ledger-inst-card">
+              <img class="ledger-inst-card__bg" src="media/img/inst/addverb.jpg" alt="Addverb Technologies robotics campus building in Greater Noida" style="object-position: center 36%;" loading="lazy" />
+              <div class="ledger-inst-card__scrim" aria-hidden="true"></div>
+              <div class="ledger-inst-card__top">
+                <span class="chip chip--safe"><span class="pulse-dot" aria-hidden="true"></span>Joining Jan 11, 2027</span>
+              </div>
+              <div class="ledger-inst-card__bottom">
+                <div class="ledger-row__org">Addverb Technologies</div>
+                <div class="ledger-row__time">Jan 11, 2027 — Incoming</div>
+                <div class="ledger-row__loc">Bot Valley, Greater Noida, India</div>
+              </div>
+            </div>
+            <div>
+              <div class="ledger-row__head">
+                <h3 class="ledger-row__role">Company Intern — Advanced Robotics</h3>
+              </div>
+              <ul class="ledger-bullets">
+                <li>Joining the <strong>Advanced Robotics</strong> division at <strong>Addverb Bot Valley, Greater Noida</strong> as a <strong>Company Intern</strong> beginning <strong>11 January 2027</strong>.</li>
+                <li>Contributing to software, control, and autonomy systems for advanced robotic platforms.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag tag--core">Advanced Robotics</span>
+                <span class="tag">Addverb Bot Valley</span>
+                <span class="tag">Company Intern</span>
+                <span class="tag">Robotics Software &amp; Control</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. University of Trento -->
+          <article id="exp-trento" class="ledger-row reveal">
+            <div class="ledger-row__num">02</div>
+            <div class="ledger-inst-card">
+              <img class="ledger-inst-card__bg" src="media/img/inst/trento.jpg" alt="University of Trento Engineering Building, Trento, Italy" style="object-position: center 44%;" loading="lazy" />
+              <div class="ledger-inst-card__scrim" aria-hidden="true"></div>
+              <div class="ledger-inst-card__top">
+                <span class="chip chip--accent">Current Research</span>
+              </div>
+              <div class="ledger-inst-card__bottom">
+                <div class="ledger-row__org">University of Trento</div>
+                <div class="ledger-row__time">June 2026 — Present</div>
+                <div class="ledger-row__loc">Trento, Italy (Remote)</div>
+                <div class="ledger-row__advisor">Advised by <strong>Prof. Andrea Del Prete</strong> &amp; <strong>Dr. Elias Fontanari</strong></div>
+              </div>
+            </div>
+            <div>
+              <div class="ledger-row__head">
+                <h3 class="ledger-row__role">Research Intern — Safe MPC &amp; Learned Control-Invariant Sets</h3>
+                <div style="display: flex; gap: 0.5rem;">
+                  <a class="btn btn--line btn--sm" href="#ongoing-vboc">VBOC Exhibit ↑</a>
+                  <button type="button" class="btn btn--ghost btn--sm" data-open-dossier="vboc-safe-mpc">4K Sims &amp; Dossier →</button>
+                </div>
+              </div>
+              <ul class="ledger-bullets">
+                <li><strong>Safe MPC for Aerial Obstacle Avoidance:</strong> Built a real-time optimal control solver in <strong>acados</strong> (C code-generation backend) for a tilted hexarotor (<strong>aSTedH</strong>), embedding a neural viability kernel (learned control-invariant safe set via <strong>l4casadi</strong> / <strong>CasADi</strong> symbolic graphs) as the terminal constraint.</li>
+                <li><strong>Automated Multi-Geometry Benchmarking:</strong> Evaluated three terminal-constraint variants (naive, zero-velocity hard-terminal, and learned safe-set with safe-abort) across <em>narrow-corridor, pillar, maze, clutter, and tunnel</em> maps—demonstrating the viability-set formulation uniquely stays feasible through tight passages or executes a collision-free safe abort.</li>
+                <li><strong>Online Non-Convex Free-Space Adaptation:</strong> Traced navigation failures to the geometric conservatism of a single axis-aligned bounding box and prototyped <strong>online adaptive box fitting</strong> for non-convex passages.</li>
+              </ul>
+
+              <div class="mpc-strip" aria-label="Conceptual aSTedH Safe MPC pipeline">
+                <div class="mpc-strip__head">
+                  <span>Conceptual Architecture · aSTedH Safe MPC Loop</span>
+                  <span>acados (C codegen) + CasADi + l4casadi</span>
+                </div>
+                <div class="mpc-strip__nodes">
+                  <div class="mpc-step">
+                    <span class="mpc-step__k">01 / Free Space</span>
+                    <span class="mpc-step__v">Online Adaptive Safe Box</span>
+                  </div>
+                  <div class="mpc-step">
+                    <span class="mpc-step__k">02 / Real-Time OCP</span>
+                    <span class="mpc-step__v">acados Hexarotor MPC</span>
+                  </div>
+                  <div class="mpc-step mpc-step--safe">
+                    <span class="mpc-step__k">03 / Terminal Set</span>
+                    <span class="mpc-step__v">Neural Viability Kernel</span>
+                  </div>
+                  <div class="mpc-step mpc-step--safe">
+                    <span class="mpc-step__k">04 / Safety</span>
+                    <span class="mpc-step__v">Feasible Passage or Safe Abort</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tags">
+                <span class="tag tag--core">acados</span>
+                <span class="tag tag--core">CasADi / l4casadi</span>
+                <span class="tag tag--core">Safe MPC</span>
+                <span class="tag">Viability Kernel</span>
+                <span class="tag">C++ / Python</span>
+                <span class="tag">aSTedH Hexarotor</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. IISc Bangalore -->
+          <article id="exp-iisc" class="ledger-row reveal">
+            <div class="ledger-row__num">03</div>
+            <div class="ledger-inst-card">
+              <img class="ledger-inst-card__bg" src="media/img/inst/iisc.jpg" alt="Indian Institute of Science (IISc) Main Building, Bengaluru" style="object-position: 80% 38%;" loading="lazy" />
+              <div class="ledger-inst-card__scrim" aria-hidden="true"></div>
+              <div class="ledger-inst-card__top">
+                <span class="chip chip--safe">IEEE IROS 2026 Workshop</span>
+              </div>
+              <div class="ledger-inst-card__bottom">
+                <div class="ledger-row__org">Indian Institute of Science (IISc)</div>
+                <div class="ledger-row__time">May 2026 — July 2026</div>
+                <div class="ledger-row__loc">HiRo Lab · Bengaluru, India</div>
+              </div>
+            </div>
+            <div>
+              <div class="ledger-row__head">
+                <h3 class="ledger-row__role">Research Intern — Safe Learning, CBF/CLF &amp; Neural ODEs</h3>
+                <div style="display: flex; gap: 0.5rem;">
+                  <a class="btn btn--line btn--sm" href="https://github.com/Zeista01/learned_cbf_for_expert_trajectory" target="_blank" rel="noopener noreferrer">Code ↗</a>
+                  <button type="button" class="btn btn--ghost btn--sm" data-open-dossier="geoshield-lfd">Dossier →</button>
+                </div>
+              </div>
+              <ul class="ledger-bullets">
+                <li><strong>Certificate-Based Safe Control from Demonstrations:</strong> Built a real-time safety filter combining a progress-conditioned Neural ODE flow, quadratic CLF, and learned composite CBF fused online through an OSQP <strong>CLF-CBF-QP</strong>.</li>
+                <li><strong>Zero-Shot Pose &amp; Shape Generalization:</strong> Designed a permutation-invariant <strong>PointNet</strong> obstacle encoder with smooth-minimum barrier fusion, pose/scale augmentation, and an exact signed-distance geometric backstop for provable non-penetration.</li>
+                <li><strong>Experimental Validation:</strong> Verified on a <strong>Franka Research 3</strong> needle-steering simulation across <strong>106 rollouts with 0 contacts</strong>, benchmarked against Analytic-SDF, CN-CBF, S²-NNDS, NODE, and APF baselines.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag tag--core">CLF-CBF-QP</span>
+                <span class="tag tag--core">Neural ODEs</span>
+                <span class="tag">PointNet</span>
+                <span class="tag">PyTorch</span>
+                <span class="tag">OSQP</span>
+                <span class="tag">Franka Research 3</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. IIT (BHU) Varanasi -->
+          <article id="exp-iitbhu" class="ledger-row reveal">
+            <div class="ledger-row__num">04</div>
+            <div class="ledger-inst-card">
+              <img class="ledger-inst-card__bg" src="media/img/inst/iitbhu.jpg" alt="IIT (BHU) Varanasi campus building" style="object-position: center 44%;" loading="lazy" />
+              <div class="ledger-inst-card__scrim" aria-hidden="true"></div>
+              <div class="ledger-inst-card__top">
+                <span class="chip">Sim-to-Hardware</span>
+              </div>
+              <div class="ledger-inst-card__bottom">
+                <div class="ledger-row__org">IIT (BHU), Varanasi</div>
+                <div class="ledger-row__time">May 2025 — July 2025</div>
+                <div class="ledger-row__loc">Varanasi, India</div>
+              </div>
+            </div>
+            <div>
+              <div class="ledger-row__head">
+                <h3 class="ledger-row__role">Research Intern — Optimal Control &amp; Embedded Hardware</h3>
+                <div style="display: flex; gap: 0.5rem;">
+                  <a class="btn btn--line btn--sm" href="https://github.com/Zeista01/LQR-control-on-DDWMR/tree/main" target="_blank" rel="noopener noreferrer">Code ↗</a>
+                  <button type="button" class="btn btn--ghost btn--sm" data-open-dossier="qbot-lqr">Hardware Clips →</button>
+                </div>
+              </div>
+              <ul class="ledger-bullets">
+                <li><strong>Time-Varying LQR Trajectory Tracking:</strong> Linearized the differential-drive unicycle kinematic model around circular and cosine reference paths and solved the matrix Riccati equation backward via <span class="inline-math">ode45</span>.</li>
+                <li><strong>Real-Time QUARC Hardware Deployment:</strong> Developed the full closed-loop architecture in <strong>MATLAB/Simulink</strong> and verified steady-state tracking on physical <strong>Quanser QBot</strong> hardware with encoder IK state estimation and low-pass filtering.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag tag--core">MATLAB / Simulink</span>
+                <span class="tag tag--core">LQR / Riccati</span>
+                <span class="tag">Quanser QUARC</span>
+                <span class="tag">QBot Hardware</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05. IvLabs, VNIT Nagpur -->
+          <article id="exp-ivlabs" class="ledger-row reveal">
+            <div class="ledger-row__num">05</div>
+            <div class="ledger-inst-card">
+              <img class="ledger-inst-card__bg" src="media/img/inst/vnit.jpg" alt="Visvesvaraya National Institute of Technology (VNIT) Nagpur Administrative Building" style="object-position: center 54%;" loading="lazy" />
+              <div class="ledger-inst-card__scrim" aria-hidden="true"></div>
+              <div class="ledger-inst-card__top">
+                <span class="chip">Leadership</span>
+              </div>
+              <div class="ledger-inst-card__bottom">
+                <div class="ledger-row__org">
+                  <a href="https://ivlabs.in/" target="_blank" rel="noopener noreferrer">IvLabs, VNIT ↗</a>
+                </div>
+                <div class="ledger-row__time">2025 — Present</div>
+                <div class="ledger-row__loc">Nagpur, India</div>
+              </div>
+            </div>
+            <div>
+              <div class="ledger-row__head">
+                <h3 class="ledger-row__role">Project Head — Robotics &amp; AI Laboratory</h3>
+              </div>
+              <ul class="ledger-bullets">
+                <li>Leading robotics project delivery and guiding junior student teams at <strong>IvLabs</strong>, VNIT Nagpur’s Robotics and Artificial Intelligence Laboratory.</li>
+                <li>Conducted hands-on <strong>Python and OpenCV workshops</strong> on robotics fundamentals for incoming first-year students and showcased the <strong>Bipedal Walking Robot</strong> hardware demonstrator at the <strong>C.V. Raman Technology Expo</strong>.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Robotics Mentorship</span>
+                <span class="tag">Python &amp; OpenCV Workshops</span>
+                <span class="tag">C.V. Raman Expo</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Chapter 04: Selected Work (Live Motion Primary + Static Insets!)
+         ==================================================================== -->
+    <section id="work" class="chapter">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div>
+            <div class="chapter-eyebrow">04 / Selected Work</div>
+            <h2 class="chapter-title">Systems, Control &amp; <em>Hardware</em></h2>
+          </div>
+          <p class="chapter-lead">
+            Live simulation rollouts and physical hardware motion take center stage—paired with crisp static hardware/model insets, quantitative profiling, and deep technical dossiers.
+          </p>
+        </div>
+
+        <div class="work-controls reveal">
+          <div class="seg-tabs" role="tablist" aria-label="Filter selected work">
+            <button type="button" class="seg-tab is-active" data-work-filter="all">All (5)</button>
+            <button type="button" class="seg-tab" data-work-filter="control">Control &amp; MPC</button>
+            <button type="button" class="seg-tab" data-work-filter="learning">Safe Learning &amp; Vision</button>
+            <button type="button" class="seg-tab" data-work-filter="hardware">Hardware Builds</button>
+          </div>
+          <span id="work-count" class="mono" style="font-size: 0.74rem; color: var(--ink-3);">05 / 05 verified projects</span>
+        </div>
+
+        <div class="work-list">
+          <!-- 01. GeoShield-LfD / Learned CBF (Two Live Lossless Rollout GIFs Side-by-Side!) -->
+          <article class="work-spread reveal" data-category="control learning">
+            <div class="work-visual duo-grid">
+              <figure class="science-plate">
+                <div class="science-plate__frame">
+                  <img src="media/gif/cbf_dynamic_transrotate.gif" alt="Lossless rollout of needle steering around translating and rotating obstacles" loading="lazy" />
+                </div>
+                <figcaption class="science-plate__meta">
+                  <strong>Moving + Rotating</strong>
+                  <span>Lossless GIF</span>
+                </figcaption>
+              </figure>
+
+              <figure class="science-plate">
+                <div class="science-plate__frame">
+                  <img src="media/gif/cbf_expanding_rotating.gif" alt="Lossless rollout of needle steering around expanding and rotating obstacles" loading="lazy" />
+                </div>
+                <figcaption class="science-plate__meta">
+                  <strong>Expanding + Rotating</strong>
+                  <span>B<sub>φ</sub>(x) · OSQP</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="work-copy">
+              <div class="work-kicker">
+                <span>01 / Safe Learning</span>
+                <span>·</span>
+                <span>IISc · IEEE IROS 2026</span>
+              </div>
+              <h3 class="work-title">GeoShield-LfD: Pose-Generalizing Control Barrier Functions</h3>
+              <p class="work-desc">
+                Certificate-based safe controller trained from expert demonstrations on a Franka Research 3 needle-steering task. Pairs a progress-conditioned Neural ODE flow, quadratic CLF, and permutation-invariant PointNet smooth-min composite CBF with an online OSQP CLF-CBF-QP safety filter and an exact analytic SDF backstop.
+              </p>
+
+              <div class="work-metrics">
+                <div>
+                  <span class="work-metric__val" style="color: var(--safe);">0 / 106</span>
+                  <span class="work-metric__lbl">Contacts</span>
+                </div>
+                <div>
+                  <span class="work-metric__val">98%</span>
+                  <span class="work-metric__lbl">Unseen-Shape Recall</span>
+                </div>
+                <div>
+                  <span class="work-metric__val">≥&nbsp;11&nbsp;mm</span>
+                  <span class="work-metric__lbl">Min Clearance</span>
+                </div>
+              </div>
+
+              <div class="tags">
+                <span class="tag tag--core">PyTorch</span>
+                <span class="tag tag--core">CLF-CBF-QP</span>
+                <span class="tag">Neural ODEs</span>
+                <span class="tag">PointNet</span>
+                <span class="tag">OSQP</span>
+                <span class="tag">MuJoCo</span>
+              </div>
+
+              <div class="work-actions">
+                <button type="button" class="btn btn--solid btn--sm" data-open-dossier="geoshield-lfd">Inspect Full Dossier →</button>
+                <a class="btn btn--line btn--sm" href="https://github.com/Zeista01/learned_cbf_for_expert_trajectory" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a class="btn btn--ghost btn--sm" href="papers/GeoShield-LfD_AIM-Ctrl_poster.pdf" target="_blank" rel="noopener noreferrer">Poster PDF ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. Quadruped Convex MPC (720p 30fps HD Stair Ascent + Walk-Pattern / Foot-Placement Graphs from Repo!) -->
+          <article class="work-spread work-spread--reverse reveal" data-category="control">
+            <div class="work-visual media-stack">
+              <div class="cinema-frame cinema-frame--16x9">
+                <video data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/go2_stairs_ascend_hd_poster.jpg" aria-label="Unitree Go2 ascending a 5-step staircase under convex QP MPC at 720p 30fps">
+                  <source src="media/video/go2_stairs_ascend_hd.mp4" type="video/mp4" />
+                </video>
+                <span class="frame-tag">Live MuJoCo · 720p 30fps Stair Ascent</span>
+                <div class="work-pip">
+                  <img src="media/img/go2_cover.jpg" alt="Unitree Go2 MuJoCo studio render" loading="lazy" />
+                  <div class="work-pip__lbl"><span>Unitree Go2</span><span>4K Model</span></div>
+                </div>
+              </div>
+
+              <!-- Walk Pattern & Per-Leg Foot Placement Graphs Directly from GitHub Repo -->
+              <div class="duo-grid" aria-label="Walk pattern contact schedule and per-leg stair foot placement graphs">
+                <div class="duo-panel">
+                  <div class="duo-panel__media duo-panel__media--dark-plot">
+                    <img src="media/img/go2_stairs_foot_placement.png" alt="Stair-climbing MPC per-leg foot placement trajectories over 5-step terrain" loading="lazy" />
+                  </div>
+                  <div class="duo-panel__cap"><span>Foot Placement vs Terrain</span><span>4 Legs</span></div>
+                </div>
+
+                <div class="duo-panel">
+                  <div class="duo-panel__media duo-panel__media--dark-plot">
+                    <img src="media/img/go2_contacts.png" alt="MPC diagonal trot walk pattern contact schedule and total vertical force ratio" loading="lazy" />
+                  </div>
+                  <div class="duo-panel__cap"><span>Walk Pattern &amp; ΣF<sub>z</sub>/mg</span><span>Diagonal Trot</span></div>
+                </div>
+              </div>
+
+              <div class="sim-strip-3" aria-label="Flat trot, stair descent, and 100 Hz latency profile">
+                <div class="sim-tile">
+                  <div class="sim-tile__media">
+                    <video data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/go2_flat_trot_hd_poster.jpg" aria-label="Unitree Go2 flat ground diagonal trot at 0.6 m/s">
+                      <source src="media/video/go2_flat_trot_hd.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                  <div class="sim-tile__cap"><span>Flat Trot</span><span>0.6 m/s</span></div>
+                </div>
+
+                <div class="sim-tile">
+                  <div class="sim-tile__media">
+                    <video data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/go2_stairs_descend_hd_poster.jpg" aria-label="Unitree Go2 descending a 5-step staircase">
+                      <source src="media/video/go2_stairs_descend_hd.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                  <div class="sim-tile__cap"><span>Stair Descent</span><span>SVD Fit</span></div>
+                </div>
+
+                <div class="sim-tile">
+                  <div class="sim-tile__media sim-tile__media--white">
+                    <img src="media/img/go2_solve_breakdown.png" alt="100 Hz MPC solve time phase breakdown" loading="lazy" />
+                  </div>
+                  <div class="sim-tile__cap"><span>100 Hz Profile</span><span>1.07 ms QP</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="work-copy">
+              <div class="work-kicker">
+                <span>02 / Legged Locomotion</span>
+                <span>·</span>
+                <span>MIT Cheetah 3 Formulation</span>
+              </div>
+              <h3 class="work-title">Dynamic Locomotion through Convex MPC</h3>
+              <p class="work-desc">
+                Programmed a centroidal-dynamics convex QP Model Predictive Controller from scratch in Python inside MuJoCo for the Unitree Go2, following Di Carlo et al. (IROS 2018). Includes gait scheduling, minimum-jerk Raibert swing planning, SVD support-plane terrain adaptation, friction-cone QP, Jacobian torque mapping, and full 100 Hz latency profiling tracing 60–73% of runtime to matrix exponential discretization rather than the solver.
+              </p>
+
+              <div class="work-metrics">
+                <div>
+                  <span class="work-metric__val">0.6 m/s</span>
+                  <span class="work-metric__lbl">Diagonal Trot</span>
+                </div>
+                <div>
+                  <span class="work-metric__val">5 Steps</span>
+                  <span class="work-metric__lbl">6 × 28 cm Stairs</span>
+                </div>
+                <div>
+                  <span class="work-metric__val">10.00 ms</span>
+                  <span class="work-metric__lbl">Mean (1.07 ms QP)</span>
+                </div>
+              </div>
+
+              <div class="tags">
+                <span class="tag tag--core">Python</span>
+                <span class="tag tag--core">MuJoCo</span>
+                <span class="tag">quadprog / OSQP</span>
+                <span class="tag">Centroidal MPC</span>
+                <span class="tag">SVD Plane Fit</span>
+              </div>
+
+              <div class="work-actions">
+                <button type="button" class="btn btn--solid btn--sm" data-open-dossier="quadruped-mpc">Inspect Dossier &amp; Plots →</button>
+                <a class="btn btn--line btn--sm" href="https://github.com/Zeista01/Dynamic_locomotion_through_convex_opt" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a class="btn btn--ghost btn--sm" href="https://drive.google.com/file/d/1cK1LNhObhayhB2hSiA99TCnudxVhrlKj/view?usp=sharing" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. Quanser QBot Hardware LQR (Live Circular Hardware Run Primary + 2K Photo PiP + Cosine Hardware Sub-Row!) -->
+          <article class="work-spread reveal" data-category="control hardware">
+            <div class="work-visual media-stack">
+              <div class="cinema-frame cinema-frame--16x9">
+                <video data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/qbot_cir_poster.jpg" aria-label="Physical Quanser QBot tracking a circular trajectory via time-varying LQR">
+                  <source src="media/video/qbot_cir.mp4" type="video/mp4" />
+                </video>
+                <span class="frame-tag">Real Hardware · Circular LQR Run</span>
+                <div class="work-pip">
+                  <img src="media/img/qbot_bot.jpg" alt="Quanser QBot physical platform photo" loading="lazy" />
+                  <div class="work-pip__lbl"><span>Quanser QBot</span><span>2.2 kg</span></div>
+                </div>
+              </div>
+
+              <div class="duo-grid">
+                <div class="duo-panel">
+                  <div class="duo-panel__media">
+                    <video data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/qbot_cos_poster.jpg" aria-label="Physical Quanser QBot tracking a smooth cosine reference path">
+                      <source src="media/video/qbot_cos.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                  <div class="duo-panel__cap"><span>Cosine Path · Hardware</span><span>QUARC</span></div>
+                </div>
+
+                <div class="duo-panel">
+                  <div class="duo-panel__media duo-panel__media--white">
+                    <img src="media/img/qbot_tracking.png" alt="Experimental vs reference circular tracking plot" loading="lazy" />
+                  </div>
+                  <div class="duo-panel__cap"><span>Experimental Tracking</span><span>R = 0.4 m</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="work-copy">
+              <div class="work-kicker">
+                <span>03 / Optimal Control</span>
+                <span>·</span>
+                <span>IIT (BHU) Hardware</span>
+              </div>
+              <h3 class="work-title">QBot Trajectory Tracking via Time-Varying LQR</h3>
+              <p class="work-desc">
+                Time-varying Linear Quadratic Regulator for real-time trajectory tracking on a differential-drive Quanser QBot. Linearizes the unicycle kinematic model about circular (0.40–0.50 m) and arbitrary smooth cosine trajectories, solves the Riccati equation via backward <span class="inline-math">ode45</span> integration in MATLAB/Simulink, and closes the loop on physical hardware via QUARC encoder IK feedback.
+              </p>
+
+              <div class="work-metrics">
+                <div>
+                  <span class="work-metric__val">QUARC</span>
+                  <span class="work-metric__lbl">Real-Time Hardware</span>
+                </div>
+                <div>
+                  <span class="work-metric__val">ode45</span>
+                  <span class="work-metric__lbl">Backward Riccati</span>
+                </div>
+                <div>
+                  <span class="work-metric__val">2 Curves</span>
+                  <span class="work-metric__lbl">Circle &amp; Cosine</span>
+                </div>
+              </div>
+
+              <div class="tags">
+                <span class="tag tag--core">MATLAB / Simulink</span>
+                <span class="tag tag--core">LQR</span>
+                <span class="tag">Quanser QUARC</span>
+                <span class="tag">Encoder IK</span>
+              </div>
+
+              <div class="work-actions">
+                <button type="button" class="btn btn--solid btn--sm" data-open-dossier="qbot-lqr">Inspect Hardware &amp; Plots →</button>
+                <a class="btn btn--line btn--sm" href="https://github.com/Zeista01/LQR-control-on-DDWMR/tree/main" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a class="btn btn--ghost btn--sm" href="https://drive.google.com/file/d/1LN1wCObXNlkXQMuBtIEajddChEQ0zk-K/preview" target="_blank" rel="noopener noreferrer">Report PDF ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. ADAS Simulation (30fps CARLA Pure Pursuit + Equal-Height Flush Sub-Row!) -->
+          <article class="work-spread work-spread--reverse reveal" data-category="control learning">
+            <div class="work-visual media-stack">
+              <div class="cinema-frame cinema-frame--16x9">
+                <video data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/adas_ppc_poster.jpg" aria-label="CARLA Pure Pursuit steering control simulation">
+                  <source src="media/video/adas_ppc.mp4" type="video/mp4" />
+                </video>
+                <span class="frame-tag">CARLA · Pure Pursuit Steering (30 fps)</span>
+              </div>
+
+              <div class="duo-grid">
+                <div class="duo-panel">
+                  <div class="duo-panel__media">
+                    <video data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/adas_carfollower_poster.jpg" aria-label="CARLA car follower longitudinal spacing regulation">
+                      <source src="media/video/adas_carfollower.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                  <div class="duo-panel__cap"><span>Car Follower</span><span>Distance Reg.</span></div>
+                </div>
+
+                <div class="duo-panel">
+                  <div class="duo-panel__media duo-panel__media--white">
+                    <img src="media/img/adas_miou.png" alt="U-Net lane segmentation MIoU and loss convergence curves" loading="lazy" />
+                  </div>
+                  <div class="duo-panel__cap"><span>U-Net MIoU</span><span>78.99 FPS · T4</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="work-copy">
+              <div class="work-kicker">
+                <span>04 / Autonomous Driving</span>
+                <span>·</span>
+                <span>CARLA &amp; PyTorch</span>
+              </div>
+              <h3 class="work-title">ADAS Simulation &amp; Real-Time Lane Segmentation</h3>
+              <p class="work-desc">
+                Built three integrated driver-assistance modules in CARLA: geometric Pure Pursuit waypoint tracking on a kinematic bicycle model, a constant inter-vehicle spacing car-follower controller, and a PyTorch U-Net lane segmentation model (Dice + BCE loss, AdamW, ReduceLROnPlateau) running at 78.99 FPS on an NVIDIA Tesla T4.
+              </p>
+
+              <div class="work-metrics">
+                <div>
+                  <span class="work-metric__val">78.99 FPS</span>
+                  <span class="work-metric__lbl">NVIDIA Tesla T4</span>
+                </div>
+                <div>
+                  <span class="work-metric__val">12.7 ms</span>
+                  <span class="work-metric__lbl">Frame Latency</span>
+                </div>
+                <div>
+                  <span class="work-metric__val">3 Stack</span>
+                  <span class="work-metric__lbl">PPC · Follower · U-Net</span>
+                </div>
+              </div>
+
+              <div class="tags">
+                <span class="tag tag--core">Python</span>
+                <span class="tag tag--core">CARLA</span>
+                <span class="tag tag--core">PyTorch U-Net</span>
+                <span class="tag">OpenCV</span>
+                <span class="tag">Pure Pursuit</span>
+              </div>
+
+              <div class="work-actions">
+                <button type="button" class="btn btn--solid btn--sm" data-open-dossier="adas-carla">Inspect Clips &amp; Masks →</button>
+                <a class="btn btn--line btn--sm" href="https://github.com/Zeista01/Advanced-Driving-Assistance-System-" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05. Bipedal Walking Robot (LIVE HD Walking Primary + Photo PiP + Cropped CAD & IK — ZERO Dead Void!) -->
+          <article class="work-spread reveal" data-category="control hardware">
+            <div class="work-visual biped-showcase">
+              <div class="biped-walk-main">
+                <div class="biped-walk-main__media">
+                  <video data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/biped_walk_hd_poster.jpg" aria-label="3D-printed 6-servo bipedal robot walking on hardware">
+                    <source src="media/video/biped_walk_hd.mp4" type="video/mp4" />
+                  </video>
+                  <span class="frame-tag">Hardware Walking Demo</span>
+                  <div class="work-pip" style="width: 112px;">
+                    <img src="media/img/biped_photo.jpg" alt="Assembled 3D-printed 6-servo biped" loading="lazy" />
+                    <div class="work-pip__lbl"><span>Build</span><span>6 Servo</span></div>
+                  </div>
+                </div>
+                <div class="duo-panel__cap">
+                  <span>6-Servo Bipedal Gait</span>
+                  <span>C.V. Raman Expo</span>
+                </div>
+              </div>
+
+              <div class="biped-right-stack">
+                <div class="biped-sub-card">
+                  <div class="biped-sub-card__media">
+                    <video data-autoloop="true" muted loop playsinline preload="metadata" poster="media/video/biped_cad_hd_poster.jpg" aria-label="Autodesk Fusion 360 parametric 2-DoF bipedal leg CAD assembly">
+                      <source src="media/video/biped_cad_hd.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                  <div class="duo-panel__cap">
+                    <span>Fusion 360 CAD Assembly</span>
+                    <span>3D Printed</span>
+                  </div>
+                </div>
+
+                <div class="biped-sub-card">
+                  <div class="biped-sub-card__media">
+                    <img src="media/gif/biped_ik.gif" alt="2-DoF DH inverse kinematics gait trajectory simulation" loading="lazy" />
+                  </div>
+                  <div class="duo-panel__cap">
+                    <span>2-DoF DH Inverse Kinematics</span>
+                    <span>Gait Sim</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="work-copy">
+              <div class="work-kicker">
+                <span>05 / Bipedal Hardware</span>
+                <span>·</span>
+                <span>C.V. Raman Technology Expo</span>
+              </div>
+              <h3 class="work-title">Bipedal Walking Robot</h3>
+              <p class="work-desc">
+                Derived 2-DoF and 3-DoF DH-parameter forward and inverse kinematics in Python to generate sinusoidal swing and straight-line retraction gaits, exporting joint lookup tables to Arduino UNO. Designed mirrored parametric CAD in Autodesk Fusion 360, 3D-printed and assembled 6 servos over I2C via PCA9685 with CoM balance stabilization.
+              </p>
+
+              <div class="work-metrics">
+                <div>
+                  <span class="work-metric__val">6 Servos</span>
+                  <span class="work-metric__lbl">PCA9685 I2C</span>
+                </div>
+                <div>
+                  <span class="work-metric__val">2 &amp; 3-DoF</span>
+                  <span class="work-metric__lbl">DH FK / IK</span>
+                </div>
+                <div>
+                  <span class="work-metric__val">Expo</span>
+                  <span class="work-metric__lbl">C.V. Raman VNIT</span>
+                </div>
+              </div>
+
+              <div class="tags">
+                <span class="tag tag--core">Python</span>
+                <span class="tag tag--core">MATLAB</span>
+                <span class="tag">Arduino / C</span>
+                <span class="tag">Fusion 360</span>
+                <span class="tag">PCA9685</span>
+              </div>
+
+              <div class="work-actions">
+                <button type="button" class="btn btn--solid btn--sm" data-open-dossier="bipedal-robot">Inspect CAD, IK &amp; Build →</button>
+                <a class="btn btn--line btn--sm" href="https://github.com/Zeista01/Bipedal-Robot" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Dedicated Side Projects Band (Same Architectural Monograph Spread Format) -->
+        <div id="side-projects" class="side-projects">
+          <div class="side-projects__head reveal">
+            <div>
+              <div class="chapter-eyebrow">Side Projects · Independent Builds &amp; Interactive Simulators</div>
+              <h3 class="side-projects__title">Side <em>Projects</em></h3>
+            </div>
+            <p class="side-projects__lead">
+              Experimental hardware prototypes and browser-native control-theory sandboxes built to test ideas rapidly and benchmark controllers side-by-side.
+            </p>
+          </div>
+
+          <div class="side-projects__list">
+            <!-- Side Project 01: Inverted Pendulum Control Playground (LQR vs MPC vs PID) -->
+            <article class="work-spread reveal">
+              <div class="work-visual media-stack">
+                <div class="cinema-frame cinema-frame--16x10" data-zoom-plate data-zoom-src="media/img/cartpole_mpc_hd.jpg" data-zoom-title="Inverted Pendulum Control Playground — Live MPC N=22 Ghost Rollout &amp; Eigenvalue HUD (1920×1200)" style="cursor: zoom-in;">
+                  <img src="media/img/cartpole_mpc_hd.jpg" alt="Browser-native Inverted Pendulum Control Playground showing cyan N=22 MPC predicted trajectory fan, linearised A and B matrices, closed-loop eigenvalues, and live angle and control plots" loading="lazy" />
+                  <span class="frame-tag" style="left: 50%; transform: translateX(-50%);">Live Browser Simulator · MPC N=22 Rollout</span>
+                  <div class="work-pip" style="width: 142px;">
+                    <img src="media/img/cartpole_lqr_pip.jpg" alt="Active LQR CARE stabilization view showing green upright pole and force vector" loading="lazy" />
+                    <div class="work-pip__lbl"><span>LQR CARE</span><span>500 Hz</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="work-copy">
+                <div class="work-kicker">
+                  <span>Side Project 01</span>
+                  <span>·</span>
+                  <span>Interactive Control Simulator</span>
+                </div>
+                <h3 class="work-title">Inverted Pendulum Control Playground (LQR vs MPC vs PID)</h3>
+                <p class="work-desc">
+                  Built a browser-native control-systems simulator for the cart-pole problem with real-time controller switching, state visualization, and live gain tuning. Implemented nonlinear RK4 physics, LQR with CARE-based gain computation, finite-horizon MPC with receding-horizon optimization, and dual-loop PID with anti-windup, then benchmarked all three controllers side-by-side.
+                </p>
+
+                <div class="work-metrics">
+                  <div>
+                    <span class="work-metric__val">500 Hz</span>
+                    <span class="work-metric__lbl">Nonlinear RK4</span>
+                  </div>
+                  <div>
+                    <span class="work-metric__val">N = 22</span>
+                    <span class="work-metric__lbl">MPC Horizon (0.55 s)</span>
+                  </div>
+                  <div>
+                    <span class="work-metric__val">LQR · MPC · PID</span>
+                    <span class="work-metric__lbl">Live Benchmark</span>
+                  </div>
+                </div>
+
+                <div class="tags">
+                  <span class="tag tag--core">JavaScript</span>
+                  <span class="tag tag--core">Canvas</span>
+                  <span class="tag tag--core">Control Theory</span>
+                  <span class="tag">LQR</span>
+                  <span class="tag">MPC</span>
+                  <span class="tag">PID</span>
+                </div>
+
+                <div class="work-actions">
+                  <a class="btn btn--solid btn--sm" href="https://zeista01.github.io/cart_pole-demo/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                  <button type="button" class="btn btn--line btn--sm" data-open-dossier="cartpole-playground">Inspect Simulator →</button>
+                  <a class="btn btn--ghost btn--sm" href="https://github.com/Zeista01/cart_pole-demo" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Side Project 02: Autonomous Algae Cleaning Bot (Edge-to-Edge Full-Height Photo + Grant Spec!) -->
+            <article class="work-spread work-spread--reverse reveal">
+              <div class="work-visual portrait-stage">
+                <div class="portrait-photo">
+                  <img src="media/img/algae_bot.jpg" alt="Autonomous Algae Cleaning Bot tracked chassis and electronics prototype" loading="lazy" />
+                </div>
+                <div class="grant-spec">
+                  <div>
+                    <span class="chip chip--safe" style="margin-bottom: 0.9rem;">MoE CBDE Funded</span>
+                    <div class="grant-spec__row">
+                      <span class="grant-spec__k">Grant Funding</span>
+                      <span class="grant-spec__v">₹58,000 Secured</span>
+                    </div>
+                    <div class="grant-spec__row" style="margin-top: 0.85rem;">
+                      <span class="grant-spec__k">Program</span>
+                      <span class="grant-spec__v">Capacity Building on Design &amp; Entrepreneurship</span>
+                    </div>
+                    <div class="grant-spec__row" style="margin-top: 0.85rem;">
+                      <span class="grant-spec__k">Sponsor</span>
+                      <span class="grant-spec__v">Indian Ministry of Education</span>
+                    </div>
+                    <div class="grant-spec__row" style="margin-top: 0.85rem;">
+                      <span class="grant-spec__k">Cycle &amp; Stage</span>
+                      <span class="grant-spec__v">Mar – May 2026 · Prototype Phase</span>
+                    </div>
+                  </div>
+                  <span class="mono" style="font-size: 0.67rem; color: var(--ink-3);">Mechanism iteration · System integration · Validation planning</span>
+                </div>
+              </div>
+
+              <div class="work-copy">
+                <div class="work-kicker">
+                  <span>Side Project 02</span>
+                  <span>·</span>
+                  <span>Grant-Funded Hardware</span>
+                </div>
+                <h3 class="work-title">Autonomous Algae Cleaning Bot</h3>
+                <p class="work-desc">
+                  Developing an Autonomous Algae Cleaning Bot under the Capacity Building on Design and Entrepreneurship (CBDE) program—a specialized initiative by the Indian Ministry of Education to foster design thinking and engineering entrepreneurship in Higher Education Institutions.
+                </p>
+
+                <div class="tags">
+                  <span class="tag tag--core">₹58,000 Grant</span>
+                  <span class="tag">Mechanism Design</span>
+                  <span class="tag">Embedded Integration</span>
+                  <span class="tag">Field Validation</span>
+                </div>
+
+                <div class="work-actions">
+                  <button type="button" class="btn btn--solid btn--sm" data-open-dossier="algae-bot">Inspect Prototype →</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Chapter 05: Technical Specification Sheet & Academic Foundations
+         ==================================================================== -->
+    <section id="capabilities" class="chapter chapter--alt">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <div>
+            <div class="chapter-eyebrow">05 / Capabilities &amp; Education</div>
+            <h2 class="chapter-title">Technical <em>Specification</em></h2>
+          </div>
+          <p class="chapter-lead">
+            Primary research tools highlighted in solid ink; supporting frameworks and embedded platforms alongside academic coursework and verified credentials.
+          </p>
+        </div>
+
+        <div class="spec-sheet reveal">
+          <div class="spec-row">
+            <span class="spec-row__num">01</span>
+            <div>
+              <h3 class="spec-row__title">Control &amp; Optimization</h3>
+              <p class="spec-row__sub">Safety-critical filtering, real-time OCP, and convex QP solvers.</p>
+            </div>
+            <div class="tags">
+              <span class="tag tag--core">Safe MPC</span>
+              <span class="tag tag--core">CBF / CLF</span>
+              <span class="tag tag--core">acados</span>
+              <span class="tag tag--core">CasADi</span>
+              <span class="tag">l4casadi</span>
+              <span class="tag">OSQP</span>
+              <span class="tag">quadprog</span>
+              <span class="tag">LQR / Riccati</span>
+              <span class="tag">Numerical Optimization</span>
+              <span class="tag">Centroidal Dynamics</span>
+            </div>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-row__num">02</span>
+            <div>
+              <h3 class="spec-row__title">Robotics &amp; Simulation</h3>
+              <p class="spec-row__sub">Physics engines, planning pipelines, and sim-to-hardware transfer.</p>
+            </div>
+            <div class="tags">
+              <span class="tag tag--core">MuJoCo</span>
+              <span class="tag tag--core">ROS 2</span>
+              <span class="tag tag--core">MATLAB / Simulink</span>
+              <span class="tag">CARLA</span>
+              <span class="tag">Quanser QUARC</span>
+              <span class="tag">Legged Locomotion</span>
+              <span class="tag">Motion Planning</span>
+              <span class="tag">Computational Geometry</span>
+            </div>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-row__num">03</span>
+            <div>
+              <h3 class="spec-row__title">Languages, AI &amp; Vision</h3>
+              <p class="spec-row__sub">Scientific computing, neural dynamical systems, and perception.</p>
+            </div>
+            <div class="tags">
+              <span class="tag tag--core">Python</span>
+              <span class="tag tag--core">C / C++</span>
+              <span class="tag tag--core">PyTorch</span>
+              <span class="tag">MATLAB</span>
+              <span class="tag">Neural ODEs</span>
+              <span class="tag">PointNet</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">U-Net</span>
+              <span class="tag">NumPy / SciPy</span>
+            </div>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-row__num">04</span>
+            <div>
+              <h3 class="spec-row__title">Hardware &amp; CAD</h3>
+              <p class="spec-row__sub">Parametric modeling, 3D fabrication, and embedded actuation.</p>
+            </div>
+            <div class="tags">
+              <span class="tag tag--core">Linux &amp; Git</span>
+              <span class="tag tag--core">Autodesk Fusion 360</span>
+              <span class="tag">Jetson Nano</span>
+              <span class="tag">Arduino UNO</span>
+              <span class="tag">ESP32</span>
+              <span class="tag">PCA9685</span>
+              <span class="tag">Motor Control</span>
+              <span class="tag">3D Printing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="academic-spread reveal">
+          <div>
+            <div class="sub-heading">Education</div>
+
+            <div class="edu-row">
+              <div class="edu-row__top">
+                <span class="edu-row__school">Visvesvaraya National Institute of Technology (VNIT), Nagpur</span>
+                <span class="edu-row__yr">2023 — 2027</span>
+              </div>
+              <div class="edu-row__deg">B.Tech, Mechanical Engineering</div>
+              <span class="edu-row__score">CGPA: 7.5 / 10</span>
+            </div>
+
+            <div class="edu-row">
+              <div class="edu-row__top">
+                <span class="edu-row__school">St. Francis School, Anpara, Uttar Pradesh (CBSE)</span>
+                <span class="edu-row__yr">2021 — 2022</span>
+              </div>
+              <div class="edu-row__deg">Class XII — Physics, Chemistry &amp; Mathematics</div>
+              <span class="edu-row__score">81.4%</span>
+            </div>
+
+            <div class="edu-row">
+              <div class="edu-row__top">
+                <span class="edu-row__school">St. Francis School, Anpara, Uttar Pradesh (CBSE)</span>
+                <span class="edu-row__yr">2019 — 2020</span>
+              </div>
+              <div class="edu-row__deg">Class X (CBSE)</div>
+              <span class="edu-row__score">90.8%</span>
+            </div>
+
+            <div class="course-block">
+              <div class="course-block__lbl">Relevant VNIT Coursework</div>
+              <div class="tags">
+                <span class="tag tag--core">Industrial Applications of Digital Twins (AA)</span>
+                <span class="tag">Industrial Robotics</span>
+                <span class="tag">Machine Vision &amp; Applications</span>
+                <span class="tag">Finite Element Method</span>
+                <span class="tag">Computer Aided Design</span>
+                <span class="tag">Computer Graphics &amp; Solid Modeling</span>
+                <span class="tag">Complex Variables &amp; Integral Transforms</span>
+                <span class="tag">Engineering Mathematics</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="sub-heading">Certifications &amp; Self-Directed Study</div>
+
+            <div class="cert-row">
+              <div>
+                <span class="cert-row__name">Modern Robotics, Course 1 — Foundations of Robot Motion</span>
+                <span class="cert-row__org">Northwestern University (Coursera)</span>
+              </div>
+              <a class="cert-link" href="https://www.coursera.org/account/accomplishments/verify/13XYJXLS4O5L" target="_blank" rel="noopener noreferrer">Verify Certificate ↗</a>
+            </div>
+
+            <div class="cert-row">
+              <div>
+                <span class="cert-row__name">Stanford EE364A — Convex Optimization I</span>
+                <span class="cert-row__org">Prof. Stephen Boyd, Stanford University</span>
+              </div>
+              <span class="mono" style="font-size: 0.7rem; color: var(--ink-3);">Lecture Series</span>
+            </div>
+
+            <div class="cert-row">
+              <div>
+                <span class="cert-row__name">Control Bootcamp</span>
+                <span class="cert-row__org">Prof. Steve Brunton, University of Washington</span>
+              </div>
+              <span class="mono" style="font-size: 0.7rem; color: var(--ink-3);">Lecture Series</span>
+            </div>
+
+            <div class="cert-row">
+              <div>
+                <span class="cert-row__name">Photogrammetry</span>
+                <span class="cert-row__org">Prof. Cyrill Stachniss, University of Bonn</span>
+              </div>
+              <span class="mono" style="font-size: 0.7rem; color: var(--ink-3);">Lecture Series</span>
+            </div>
+
+            <div class="course-block">
+              <div class="course-block__lbl">Core Research Interests</div>
+              <div class="tags">
+                <span class="tag">Safety-Critical Control (CBF/CLF)</span>
+                <span class="tag">Safe &amp; Receding-Constraint MPC</span>
+                <span class="tag">Viability Kernels &amp; Safety Certificates</span>
+                <span class="tag">Hardware–Software Co-Design</span>
+                <span class="tag">Legged &amp; Aerial Locomotion</span>
+                <span class="tag">Convex Optimization</span>
+                <span class="tag">Reconfigurable Robotics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Chapter 06: Monumental Closing Contact
+         ==================================================================== -->
+    <section id="contact" class="chapter">
+      <div class="wrap">
+        <div class="contact-grid reveal">
+          <div>
+            <div class="chapter-eyebrow">06 / Contact</div>
+            <h2 class="contact-headline">Let’s build <em>provably safe</em> robots.</h2>
+            <p class="contact-note">
+              Open to research discussions on safety-critical control, real-time MPC, legged &amp; aerial locomotion, and academic collaborations.
+            </p>
+            <div class="contact-email-bar">
+              <a class="big-email" href="mailto:aniket21singh07@gmail.com">aniket21singh07@gmail.com</a>
+              <button type="button" id="copy-email-btn" class="btn btn--line btn--sm">Copy address</button>
+            </div>
+            <p id="email-copy-status" class="mono" role="status" aria-live="polite" style="margin-top: 0.65rem; font-size: 0.73rem; color: var(--safe); min-height: 1.1em;"></p>
+          </div>
+
+          <div class="channel-list">
+            <a class="channel-item" href="https://github.com/Zeista01" target="_blank" rel="noopener noreferrer">
+              <div>
+                <div class="channel-item__k">GitHub</div>
+                <div class="channel-item__v">github.com/Zeista01</div>
+              </div>
+              <span class="channel-item__arrow">↗</span>
+            </a>
+
+            <a class="channel-item" href="https://www.linkedin.com/in/aniket-kumar-84829b2a7/" target="_blank" rel="noopener noreferrer">
+              <div>
+                <div class="channel-item__k">LinkedIn</div>
+                <div class="channel-item__v">Aniket Kumar Singh</div>
+              </div>
+              <span class="channel-item__arrow">↗</span>
+            </a>
+
+            <a class="channel-item" href="cv/Aniket_Kumar_Singh_CV.pdf" target="_blank" rel="noopener noreferrer">
+              <div>
+                <div class="channel-item__k">Curriculum Vitae</div>
+                <div class="channel-item__v">Download Latest CV (PDF)</div>
+              </div>
+              <span class="channel-item__arrow">↗</span>
+            </a>
+
+            <div class="channel-item">
+              <div>
+                <div class="channel-item__k">Base</div>
+                <div class="channel-item__v">VNIT Nagpur · Addverb Bot Valley, Greater Noida (Jan ’27)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <span>© 2026 Aniket Kumar Singh</span>
+      <span class="footer-safe">h(x) ≥ 0 · Forward invariant.</span>
+      <a class="footer-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Technical Dossier Modal
+       ====================================================================== -->
+  <div id="dossier-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="dossier-title" aria-hidden="true">
+    <article class="dossier">
+      <header class="dossier__header">
+        <div>
+          <div id="dossier-kicker" class="dossier__kicker"></div>
+          <h2 id="dossier-title" class="dossier__title"></h2>
+          <p id="dossier-subtitle" class="dossier__subtitle"></p>
+        </div>
+        <button type="button" id="dossier-close" class="dossier__close" aria-label="Close technical dossier">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </header>
+
+      <div class="dossier__gallery">
+        <div id="dossier-stage" class="dossier__stage"></div>
+        <div class="dossier__media-bar">
+          <span id="dossier-caption" class="dossier__caption"></span>
+          <span id="dossier-counter" class="mono" style="font-size: 0.72rem; color: #94a3b8;">01 / 01</span>
+        </div>
+        <div id="dossier-thumbs" class="dossier__thumbs"></div>
+      </div>
+
+      <div class="dossier__body">
+        <div id="dossier-kpis" class="dossier__kpis"></div>
+
+        <div class="dossier__grid">
+          <div>
+            <h3 class="dossier__h">System Overview</h3>
+            <p id="dossier-overview" class="dossier__text" style="margin-bottom: 1.3rem;"></p>
+
+            <h3 class="dossier__h">Key Engineering Details</h3>
+            <ul id="dossier-highlights" class="dossier__list"></ul>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 1.35rem;">
+            <div id="dossier-formula-wrap">
+              <h3 class="dossier__h">Formulation &amp; Parameters</h3>
+              <pre id="dossier-formula" class="formula-box"></pre>
+            </div>
+
+            <div id="dossier-bench-wrap" hidden>
+              <h3 id="dossier-bench-title" class="dossier__h">Benchmarks</h3>
+              <div class="bench-wrap">
+                <table id="dossier-bench-table" class="bench-table"></table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="dossier__footer">
+        <div id="dossier-stack" class="tags"></div>
+        <div id="dossier-actions" class="dossier__actions"></div>
+      </footer>
+    </article>
+  </div>
+
+  <!-- ======================================================================
+       Full-Screen High-Resolution Archival Plate & IROS '26 Poster Lightbox
+       ====================================================================== -->
+  <div id="poster-lightbox" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="High-Resolution Research Plate Viewer" aria-hidden="true">
+    <div class="poster-lightbox">
+      <div class="poster-lightbox__bar">
+        <span id="poster-lightbox-title" class="mono" style="font-size: 0.75rem;">GeoShield-LfD · IEEE IROS 2026 AIM-Ctrl Workshop Poster (2807×1984 · Scannable QR)</span>
+        <div style="display: flex; gap: 0.5rem; align-items: center;">
+          <button type="button" id="poster-zoom-toggle" class="arch-btn is-active">Zoom 165%</button>
+          <a id="poster-lightbox-download" class="arch-btn" href="papers/GeoShield-LfD_AIM-Ctrl_poster.pdf" target="_blank" rel="noopener noreferrer">Download Vector PDF ↗</a>
+          <button type="button" id="poster-lightbox-close" class="dossier__close" aria-label="Close high-resolution viewer" style="width: 34px; height: 34px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="poster-lightbox__scroll">
+        <img id="poster-lightbox-img" class="poster-lightbox__img" src="media/img/geoshield_poster.png" alt="Full-resolution research figure" />
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
 </html>
